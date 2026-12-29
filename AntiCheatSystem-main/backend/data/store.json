@@ -1,0 +1,3376 @@
+{
+  "problems": [
+    {
+      "id": "E1",
+      "key": "TWOSUM",
+      "title": "Two Sum",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays / Hash Table",
+      "desc": "Given N integers and a target integer T, find the 0-based indices of the two numbers such that they add up to T. Print the two indices separated by a space in increasing order.",
+      "con": "2 <= N <= 10^4, -10^9 <= nums[i], T <= 10^9. Exactly one solution exists.",
+      "si": "4 9\n2 7 11 15",
+      "so": "0 1",
+      "eo": "0 1",
+      "ht": "3 6\n3 2 4\n---\n1 2\n===\n2 6\n3 3\n---\n0 1",
+      "origId": "LC1"
+    },
+    {
+      "id": "E2",
+      "key": "PALINDROMENUM",
+      "title": "Palindrome Number",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Math",
+      "desc": "Given an integer X, print true if X is a palindrome, and false otherwise.",
+      "con": "-2^31 <= X <= 2^31 - 1",
+      "si": "121",
+      "so": "true",
+      "eo": "true",
+      "ht": "-121\n---\nfalse\n===\n10\n---\nfalse\n===\n12321\n---\ntrue",
+      "origId": "LC9"
+    },
+    {
+      "id": "E3",
+      "key": "VALIDPARENS",
+      "title": "Valid Parentheses",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Stack / Strings",
+      "desc": "Given a string S containing just the characters '(', ')', '{', '}', '[' and ']', determine if the input string is valid. Print true or false.",
+      "con": "1 <= |S| <= 10^4",
+      "si": "()[]{}",
+      "so": "true",
+      "eo": "true",
+      "ht": "(]\n---\nfalse\n===\n([{}])\n---\ntrue\n===\n(\n---\nfalse",
+      "origId": "LC20"
+    },
+    {
+      "id": "E4",
+      "key": "MERGESORTEDLISTS",
+      "title": "Merge Two Sorted Lists",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Linked List / Two Pointers",
+      "desc": "Read N (size of first list) followed by N sorted integers. Then read M (size of second list) followed by M sorted integers. Output the merged sorted sequence separated by spaces.",
+      "con": "0 <= N, M <= 1000",
+      "si": "3\n1 2 4\n3\n1 3 4",
+      "so": "1 1 2 3 4 4",
+      "eo": "1 1 2 3 4 4",
+      "ht": "0\n\n1\n0\n---\n0\n===\n2\n5 10\n2\n2 7\n---\n2 5 7 10",
+      "origId": "LC21"
+    },
+    {
+      "id": "E5",
+      "key": "REMOVEDUPES",
+      "title": "Remove Duplicates from Sorted Array",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays / Two Pointers",
+      "desc": "Given N and a sorted integer array of size N, remove the duplicates in-place such that each unique element appears only once. Print K (number of unique elements) followed by the unique elements on the next line.",
+      "con": "1 <= N <= 3 * 10^4",
+      "si": "3\n1 1 2",
+      "so": "2\n1 2",
+      "eo": "2\n1 2",
+      "ht": "10\n0 0 1 1 1 2 2 3 3 4\n---\n5\n0 1 2 3 4",
+      "origId": "LC26"
+    },
+    {
+      "id": "E6",
+      "key": "REMOVEVAL",
+      "title": "Remove Element",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays / Two Pointers",
+      "desc": "Read N and val, followed by an integer array of size N. Remove all occurrences of val. Output the count of remaining elements K, followed by the remaining elements in their relative order.",
+      "con": "0 <= N <= 100",
+      "si": "4 3\n3 2 2 3",
+      "so": "2\n2 2",
+      "eo": "2\n2 2",
+      "ht": "8 2\n0 1 2 2 3 0 4 2\n---\n5\n0 1 3 0 4",
+      "origId": "LC27"
+    },
+    {
+      "id": "E7",
+      "key": "SEARCHINSERT",
+      "title": "Search Insert Position",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Binary Search",
+      "desc": "Given a sorted array of distinct integers and a target value, return the index if the target is found. If not, return the index where it would be if it were inserted in order.",
+      "con": "1 <= N <= 10^4",
+      "si": "4 5\n1 3 5 6",
+      "so": "2",
+      "eo": "2",
+      "ht": "4 2\n1 3 5 6\n---\n1\n===\n4 7\n1 3 5 6\n---\n4",
+      "origId": "LC35"
+    },
+    {
+      "id": "E8",
+      "key": "PLUSONE",
+      "title": "Plus One",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays / Math",
+      "desc": "You are given a large integer represented as an integer array of N digits. Increment the large integer by one and return the resulting array of digits separated by space.",
+      "con": "1 <= N <= 100",
+      "si": "3\n1 2 3",
+      "so": "1 2 4",
+      "eo": "1 2 4",
+      "ht": "1\n9\n---\n1 0\n===\n3\n9 9 9\n---\n1 0 0 0",
+      "origId": "LC66"
+    },
+    {
+      "id": "E9",
+      "key": "ADDBINARY",
+      "title": "Add Binary",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Bit Manipulation / Strings",
+      "desc": "Given two binary strings a and b, print their sum as a binary string.",
+      "con": "1 <= |a|, |b| <= 10^4",
+      "si": "11 1",
+      "so": "100",
+      "eo": "100",
+      "ht": "1010 1011\n---\n10101",
+      "origId": "LC67"
+    },
+    {
+      "id": "E10",
+      "key": "DEDUPELIST",
+      "title": "Remove Duplicates from Sorted List",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Linked List",
+      "desc": "Given N and a sorted linked list of N numbers, delete all duplicates such that each element appears only once. Print the resulting sequence.",
+      "con": "0 <= N <= 300",
+      "si": "3\n1 1 2",
+      "so": "1 2",
+      "eo": "1 2",
+      "ht": "5\n1 1 2 3 3\n---\n1 2 3",
+      "origId": "LC83"
+    },
+    {
+      "id": "E11",
+      "key": "MERGESORTEDARR",
+      "title": "Merge Sorted Array",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays / Two Pointers",
+      "desc": "Read m and n. Then read m integers of array nums1, followed by n integers of array nums2. Output nums1 and nums2 merged into a single sorted array.",
+      "con": "0 <= m, n <= 200",
+      "si": "3 3\n1 2 3\n2 5 6",
+      "so": "1 2 2 3 5 6",
+      "eo": "1 2 2 3 5 6",
+      "ht": "1 0\n1\n\n---\n1\n===\n0 1\n\n1\n---\n1",
+      "origId": "LC88"
+    },
+    {
+      "id": "E12",
+      "key": "INORDERTRAV",
+      "title": "Binary Tree Inorder Traversal",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Trees / DFS",
+      "desc": "Given an array of values representing a binary tree in level-order (where 'null' represents missing child), output its inorder traversal sequence separated by space.",
+      "con": "0 <= nodes <= 100",
+      "si": "1 null 2 3",
+      "so": "1 3 2",
+      "eo": "1 3 2",
+      "ht": "1 2 3 4 5\n---\n4 2 5 1 3",
+      "origId": "LC94"
+    },
+    {
+      "id": "E13",
+      "key": "SAMETREE",
+      "title": "Same Tree",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Trees / Recursion",
+      "desc": "Given level-order strings for two binary trees p and q on separate lines, check if they are identical in structure and node values. Output true or false.",
+      "con": "0 <= nodes <= 100",
+      "si": "1 2 3\n1 2 3",
+      "so": "true",
+      "eo": "true",
+      "ht": "1 2\n1 null 2\n---\nfalse",
+      "origId": "LC100"
+    },
+    {
+      "id": "E14",
+      "key": "SYMTREE",
+      "title": "Symmetric Tree",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Trees",
+      "desc": "Given the level-order representation of a binary tree, print true if it is a mirror of itself (symmetric around its center), and false otherwise.",
+      "con": "1 <= nodes <= 1000",
+      "si": "1 2 2 3 4 4 3",
+      "so": "true",
+      "eo": "true",
+      "ht": "1 2 2 null 3 null 3\n---\nfalse",
+      "origId": "LC101"
+    },
+    {
+      "id": "E15",
+      "key": "MAXDEPTHTREE",
+      "title": "Maximum Depth of Binary Tree",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Trees / DFS",
+      "desc": "Given a binary tree's level-order string, print its maximum depth (number of nodes along the longest path from root to leaf).",
+      "con": "0 <= nodes <= 10^4",
+      "si": "3 9 20 null null 15 7",
+      "so": "3",
+      "eo": "3",
+      "ht": "1 null 2\n---\n2\n===\n1\n---\n1",
+      "origId": "LC104"
+    },
+    {
+      "id": "E16",
+      "key": "SORTEDARRTOBST",
+      "title": "Convert Sorted Array to Binary Search Tree",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Binary Search Tree",
+      "desc": "Given N and a sorted array of N numbers, convert it into a height-balanced BST. Print the root node value followed by its maximum depth.",
+      "con": "1 <= N <= 10^4",
+      "si": "5\n-10 -3 0 5 9",
+      "so": "0 3",
+      "eo": "0 3",
+      "ht": "2\n1 3\n---\n3 2",
+      "origId": "LC108"
+    },
+    {
+      "id": "E17",
+      "key": "MINDEPTHTREE",
+      "title": "Minimum Depth of Binary Tree",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Trees / BFS",
+      "desc": "Given the level-order representation of a binary tree, find its minimum depth (the number of nodes along the shortest path from root to the nearest leaf).",
+      "con": "0 <= nodes <= 10^5",
+      "si": "3 9 20 null null 15 7",
+      "so": "2",
+      "eo": "2",
+      "ht": "2 null 3 null 4 null 5 null 6\n---\n5",
+      "origId": "LC111"
+    },
+    {
+      "id": "E18",
+      "key": "PATHSUM",
+      "title": "Path Sum",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Trees / DFS",
+      "desc": "Read targetSum on line 1, followed by level-order representation of tree on line 2. Print true if the tree has a root-to-leaf path such that sum equals targetSum, else false.",
+      "con": "-1000 <= targetSum <= 1000",
+      "si": "22\n5 4 8 11 null 13 4 7 2 null null null 1",
+      "so": "true",
+      "eo": "true",
+      "ht": "5\n1 2 3\n---\nfalse",
+      "origId": "LC112"
+    },
+    {
+      "id": "E19",
+      "key": "PASCAL2",
+      "title": "Pascal's Triangle II",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Dynamic Programming / Math",
+      "desc": "Given an integer rowIndex (0-indexed), return the rowIndex-th row of the Pascal's triangle separated by space.",
+      "con": "0 <= rowIndex <= 33",
+      "si": "3",
+      "so": "1 3 3 1",
+      "eo": "1 3 3 1",
+      "ht": "0\n---\n1\n===\n1\n---\n1 1\n===\n4\n---\n1 4 6 4 1",
+      "origId": "LC119"
+    },
+    {
+      "id": "E20",
+      "key": "VALIDPALIN",
+      "title": "Valid Palindrome",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Strings / Two Pointers",
+      "desc": "A phrase is a palindrome if, after converting all uppercase letters into lowercase and removing all non-alphanumeric characters, it reads the same forward and backward. Print true or false.",
+      "con": "1 <= |S| <= 2 * 10^5",
+      "si": "A man, a plan, a canal: Panama",
+      "so": "true",
+      "eo": "true",
+      "ht": "race a car\n---\nfalse\n===\n \n---\ntrue",
+      "origId": "LC125"
+    },
+    {
+      "id": "E21",
+      "key": "SINGLENUM",
+      "title": "Single Number",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Bit Manipulation",
+      "desc": "Given N and an array of N numbers where every element appears twice except for one, find and output that single element.",
+      "con": "1 <= N <= 3 * 10^4",
+      "si": "3\n2 2 1",
+      "so": "1",
+      "eo": "1",
+      "ht": "5\n4 1 2 1 2\n---\n4",
+      "origId": "LC136"
+    },
+    {
+      "id": "E22",
+      "key": "LINKEDCYCLE",
+      "title": "Linked List Cycle",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Linked List / Two Pointers",
+      "desc": "Given N nodes and pos (0-indexed position where tail links back to, or -1 if no cycle), print true if there is a cycle, and false otherwise.",
+      "con": "0 <= N <= 10^4",
+      "si": "4 1\n3 2 0 -4",
+      "so": "true",
+      "eo": "true",
+      "ht": "1 -1\n1\n---\nfalse\n===\n2 0\n1 2\n---\ntrue",
+      "origId": "LC141"
+    },
+    {
+      "id": "E23",
+      "key": "PREORDERTRAV",
+      "title": "Binary Tree Preorder Traversal",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Trees / DFS",
+      "desc": "Given the level-order representation of a binary tree, output its preorder traversal sequence separated by spaces.",
+      "con": "0 <= nodes <= 100",
+      "si": "1 null 2 3",
+      "so": "1 2 3",
+      "eo": "1 2 3",
+      "ht": "1 2 3 4 5\n---\n1 2 4 5 3",
+      "origId": "LC144"
+    },
+    {
+      "id": "E24",
+      "key": "POSTORDERTRAV",
+      "title": "Binary Tree Postorder Traversal",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Trees / DFS",
+      "desc": "Given the level-order representation of a binary tree, output its postorder traversal sequence separated by spaces.",
+      "con": "0 <= nodes <= 100",
+      "si": "1 null 2 3",
+      "so": "3 2 1",
+      "eo": "3 2 1",
+      "ht": "1 2 3 4 5\n---\n4 5 2 3 1",
+      "origId": "LC145"
+    },
+    {
+      "id": "E25",
+      "key": "INTERSECTLISTS",
+      "title": "Intersection of Two Linked Lists",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Linked List",
+      "desc": "Given two lists, find the value of the node at which the two lists intersect. If they do not intersect, print 0.",
+      "con": "1 <= N, M <= 1000",
+      "si": "5 6 8\n4 1 8 4 5\n5 6 1 8 4 5",
+      "so": "8",
+      "eo": "8",
+      "ht": "3 3 0\n2 6 4\n1 5\n---\n0",
+      "origId": "LC160"
+    },
+    {
+      "id": "E26",
+      "key": "MAJORITYEL",
+      "title": "Majority Element",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays / Boyer-Moore",
+      "desc": "Given N and an array of N numbers, print the majority element that appears more than ⌊N / 2⌋ times.",
+      "con": "1 <= N <= 5 * 10^4",
+      "si": "3\n3 2 3",
+      "so": "3",
+      "eo": "3",
+      "ht": "7\n2 2 1 1 1 2 2\n---\n2",
+      "origId": "LC169"
+    },
+    {
+      "id": "E27",
+      "key": "ONEBITS",
+      "title": "Number of 1 Bits",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Bit Manipulation",
+      "desc": "Given a positive integer N, return the number of set bits ('1's) it has (the Hamming weight).",
+      "con": "1 <= N <= 2^31 - 1",
+      "si": "11",
+      "so": "3",
+      "eo": "3",
+      "ht": "128\n---\n1\n===\n2147483645\n---\n30",
+      "origId": "LC191"
+    },
+    {
+      "id": "E28",
+      "key": "REMOVELISTVAL",
+      "title": "Remove Linked List Elements",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Linked List",
+      "desc": "Read N and val on line 1, followed by N integers on line 2. Remove all nodes of value val and print the remaining list, or 'empty' if list is empty.",
+      "con": "0 <= N <= 10^4",
+      "si": "7 6\n1 2 6 3 4 5 6",
+      "so": "1 2 3 4 5",
+      "eo": "1 2 3 4 5",
+      "ht": "4 7\n7 7 7 7\n---\nempty",
+      "origId": "LC203"
+    },
+    {
+      "id": "E29",
+      "key": "REVERSELIST",
+      "title": "Reverse Linked List",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Linked List",
+      "desc": "Given N and an integer sequence of N numbers, reverse the list and print the numbers separated by spaces.",
+      "con": "0 <= N <= 5000",
+      "si": "5\n1 2 3 4 5",
+      "so": "5 4 3 2 1",
+      "eo": "5 4 3 2 1",
+      "ht": "2\n1 2\n---\n2 1\n===\n1\n42\n---\n42",
+      "origId": "LC206"
+    },
+    {
+      "id": "E30",
+      "key": "CONTAINSREC",
+      "title": "Contains Duplicate",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays / Hash Table",
+      "desc": "Given N and an array of N integers, print true if any value appears at least twice, and false if every element is distinct.",
+      "con": "1 <= N <= 10^5",
+      "si": "4\n1 2 3 1",
+      "so": "true",
+      "eo": "true",
+      "ht": "4\n1 2 3 4\n---\nfalse\n===\n10\n1 1 1 3 3 4 3 2 4 2\n---\ntrue",
+      "origId": "LC217"
+    },
+    {
+      "id": "E31",
+      "key": "INVERTBT",
+      "title": "Invert Binary Tree",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Trees",
+      "desc": "Given the level-order representation of a binary tree, invert the tree (swap left and right child at each node) and print the resulting level-order string.",
+      "con": "0 <= nodes <= 100",
+      "si": "4 2 7 1 3 6 9",
+      "so": "4 7 2 9 6 3 1",
+      "eo": "4 7 2 9 6 3 1",
+      "ht": "2 1 3\n---\n2 3 1",
+      "origId": "LC226"
+    },
+    {
+      "id": "E32",
+      "key": "SUMMARYRANGES",
+      "title": "Summary Ranges",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays",
+      "desc": "Given N and a sorted unique integer array, return the smallest sorted list of ranges that cover all numbers. Output ranges separated by space (e.g. 0->2 4->5 7).",
+      "con": "0 <= N <= 100",
+      "si": "6\n0 1 2 4 5 7",
+      "so": "0->2 4->5 7",
+      "eo": "0->2 4->5 7",
+      "ht": "6\n0 2 3 4 6 8 9\n---\n0 2->4 6 8->9",
+      "origId": "LC228"
+    },
+    {
+      "id": "E33",
+      "key": "POWEROFTWO",
+      "title": "Power of Two",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Bit Manipulation / Math",
+      "desc": "Given an integer n, print true if it is a power of two, otherwise false.",
+      "con": "-2^31 <= n <= 2^31 - 1",
+      "si": "16",
+      "so": "true",
+      "eo": "true",
+      "ht": "3\n---\nfalse\n===\n1\n---\ntrue\n===\n0\n---\nfalse",
+      "origId": "LC231"
+    },
+    {
+      "id": "E34",
+      "key": "PALINLIST",
+      "title": "Palindrome Linked List",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Linked List / Two Pointers",
+      "desc": "Given N and a sequence of N numbers, print true if the sequence is a palindrome, else false.",
+      "con": "1 <= N <= 10^5",
+      "si": "4\n1 2 2 1",
+      "so": "true",
+      "eo": "true",
+      "ht": "2\n1 2\n---\nfalse\n===\n5\n1 2 3 2 1\n---\ntrue",
+      "origId": "LC234"
+    },
+    {
+      "id": "E35",
+      "key": "VALIDANAGRAM",
+      "title": "Valid Anagram",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Strings / Hash Table",
+      "desc": "Given two lowercase strings s and t on separate lines, print true if t is an anagram of s, and false otherwise.",
+      "con": "1 <= |s|, |t| <= 5 * 10^4",
+      "si": "anagram\nnagaram",
+      "so": "true",
+      "eo": "true",
+      "ht": "rat\ncar\n---\nfalse",
+      "origId": "LC242"
+    },
+    {
+      "id": "E36",
+      "key": "BTPATHS",
+      "title": "Binary Tree Paths",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Trees / Backtracking",
+      "desc": "Given the level-order representation of a binary tree, return all root-to-leaf paths separated by space (formatted like 1->2->5).",
+      "con": "1 <= nodes <= 100",
+      "si": "1 2 3 null 5",
+      "so": "1->2->5 1->3",
+      "eo": "1->2->5 1->3",
+      "ht": "1\n---\n1",
+      "origId": "LC257"
+    },
+    {
+      "id": "E37",
+      "key": "ADDDIGITS",
+      "title": "Add Digits",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Math / Digital Root",
+      "desc": "Given an integer num, repeatedly add all its digits until the result has only one digit, and print it.",
+      "con": "0 <= num <= 2^31 - 1",
+      "si": "38",
+      "so": "2",
+      "eo": "2",
+      "ht": "0\n---\n0\n===\n11\n---\n2",
+      "origId": "LC258"
+    },
+    {
+      "id": "E38",
+      "key": "MISSINGNUM",
+      "title": "Missing Number",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays / Bit Manipulation",
+      "desc": "Given N and an array containing N distinct numbers in the range [0, N], return the only number in the range that is missing from the array.",
+      "con": "1 <= N <= 10^4",
+      "si": "3\n3 0 1",
+      "so": "2",
+      "eo": "2",
+      "ht": "2\n0 1\n---\n2\n===\n9\n9 6 4 2 3 5 7 0 1\n---\n8",
+      "origId": "LC268"
+    },
+    {
+      "id": "E39",
+      "key": "MOVEZEROES",
+      "title": "Move Zeroes",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays / Two Pointers",
+      "desc": "Given N and an integer array, move all 0's to the end while maintaining the relative order of the non-zero elements. Print the resulting array.",
+      "con": "1 <= N <= 10^4",
+      "si": "5\n0 1 0 3 12",
+      "so": "1 3 12 0 0",
+      "eo": "1 3 12 0 0",
+      "ht": "1\n0\n---\n0\n===\n3\n1 0 2\n---\n1 2 0",
+      "origId": "LC283"
+    },
+    {
+      "id": "E40",
+      "key": "WORDPATTERN",
+      "title": "Word Pattern",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Hash Table / Strings",
+      "desc": "Given a pattern string and a string s of space-separated words, print true if s follows the exact same pattern bijectively, and false otherwise.",
+      "con": "1 <= |pattern| <= 300",
+      "si": "abba\ndog cat cat dog",
+      "so": "true",
+      "eo": "true",
+      "ht": "abba\ndog cat cat fish\n---\nfalse\n===\naaaa\ndog cat cat dog\n---\nfalse",
+      "origId": "LC290"
+    },
+    {
+      "id": "E41",
+      "key": "POWEROFTHREE",
+      "title": "Power of Three",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Math",
+      "desc": "Given an integer n, print true if it is a power of three, else false.",
+      "con": "-2^31 <= n <= 2^31 - 1",
+      "si": "27",
+      "so": "true",
+      "eo": "true",
+      "ht": "0\n---\nfalse\n===\n9\n---\ntrue\n===\n45\n---\nfalse",
+      "origId": "LC326"
+    },
+    {
+      "id": "E42",
+      "key": "REVERSES",
+      "title": "Reverse String",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Strings / Two Pointers",
+      "desc": "Read a string S. Print the reversed string.",
+      "con": "1 <= |S| <= 10^5",
+      "si": "hello",
+      "so": "olleh",
+      "eo": "olleh",
+      "ht": "Hannah\n---\nhannaH",
+      "origId": "LC344"
+    },
+    {
+      "id": "E43",
+      "key": "INTERSECTARR",
+      "title": "Intersection of Two Arrays",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays / Hash Table",
+      "desc": "Read N, then N integers for array 1; then M, then M integers for array 2. Output the unique intersection elements in sorted order separated by space.",
+      "con": "1 <= N, M <= 1000",
+      "si": "4\n1 2 2 1\n2\n2 2",
+      "so": "2",
+      "eo": "2",
+      "ht": "3\n4 9 5\n5\n9 4 9 8 4\n---\n4 9",
+      "origId": "LC349"
+    },
+    {
+      "id": "E44",
+      "key": "GUESSHIGH",
+      "title": "Guess Number Higher or Lower",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Binary Search",
+      "desc": "Given n (range 1 to n) and pick (the picked secret number), find the secret number using binary search and print it.",
+      "con": "1 <= pick <= n <= 2^31 - 1",
+      "si": "10 6",
+      "so": "6",
+      "eo": "6",
+      "ht": "1 1\n---\n1\n===\n2 1\n---\n1",
+      "origId": "LC374"
+    },
+    {
+      "id": "E45",
+      "key": "RANSOMNOTE",
+      "title": "Ransom Note",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Hash Table / Strings",
+      "desc": "Given two strings ransomNote and magazine on separate lines, print true if ransomNote can be constructed using letters from magazine, else false.",
+      "con": "1 <= lengths <= 10^5",
+      "si": "a\nb",
+      "so": "false",
+      "eo": "false",
+      "ht": "aa\nab\n---\nfalse\n===\naa\naab\n---\ntrue",
+      "origId": "LC383"
+    },
+    {
+      "id": "E46",
+      "key": "FIRSTUNIQUECHAR",
+      "title": "First Unique Character in a String",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Hash Table / Strings",
+      "desc": "Given a string s, find the first non-repeating character in it and print its 0-based index. If it does not exist, print -1.",
+      "con": "1 <= |s| <= 10^5",
+      "si": "leetcode",
+      "so": "0",
+      "eo": "0",
+      "ht": "loveleetcode\n---\n2\n===\naabb\n---\n-1",
+      "origId": "LC387"
+    },
+    {
+      "id": "E47",
+      "key": "ISSUBSEQ",
+      "title": "Is Subsequence",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Two Pointers / Strings",
+      "desc": "Given two strings s and t on separate lines, print true if s is a subsequence of t, or false otherwise.",
+      "con": "0 <= |s| <= 100, 0 <= |t| <= 10^4",
+      "si": "abc\nahbgdc",
+      "so": "true",
+      "eo": "true",
+      "ht": "axc\nahbgdc\n---\nfalse",
+      "origId": "LC392"
+    },
+    {
+      "id": "E48",
+      "key": "FIZZBUZZ",
+      "title": "Fizz Buzz",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Math / Strings",
+      "desc": "Given an integer n, print the 1-indexed string representation from 1 to n separated by space where multiples of 3 are 'Fizz', 5 are 'Buzz', and both are 'FizzBuzz'.",
+      "con": "1 <= n <= 10^4",
+      "si": "5",
+      "so": "1 2 Fizz 4 Buzz",
+      "eo": "1 2 Fizz 4 Buzz",
+      "ht": "3\n---\n1 2 Fizz\n===\n15\n---\n1 2 Fizz 4 Buzz Fizz 7 8 Fizz Buzz 11 Fizz 13 14 FizzBuzz",
+      "origId": "LC412"
+    },
+    {
+      "id": "E49",
+      "key": "ADDSTRINGS",
+      "title": "Add Strings",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Math / Strings",
+      "desc": "Given two non-negative integers num1 and num2 represented as strings, return the sum of num1 and num2 as a string.",
+      "con": "1 <= lengths <= 10^4",
+      "si": "11 123",
+      "so": "134",
+      "eo": "134",
+      "ht": "456 77\n---\n533\n===\n0 0\n---\n0",
+      "origId": "LC415"
+    },
+    {
+      "id": "E50",
+      "key": "MAXCONSEC1",
+      "title": "Max Consecutive Ones",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays",
+      "desc": "Given N and a binary array of N elements, return the maximum number of consecutive 1's in the array.",
+      "con": "1 <= N <= 10^5",
+      "si": "6\n1 1 0 1 1 1",
+      "so": "3",
+      "eo": "3",
+      "ht": "6\n1 0 1 1 0 1\n---\n2",
+      "origId": "LC485"
+    },
+    {
+      "id": "E51",
+      "key": "PERFECTNUM",
+      "title": "Perfect Number",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Math",
+      "desc": "A perfect number is a positive integer that is equal to the sum of its positive divisors excluding itself. Print true if num is perfect, else false.",
+      "con": "1 <= num <= 10^8",
+      "si": "28",
+      "so": "true",
+      "eo": "true",
+      "ht": "7\n---\nfalse\n===\n6\n---\ntrue",
+      "origId": "LC507"
+    },
+    {
+      "id": "E52",
+      "key": "FIBONACCI",
+      "title": "Fibonacci Number",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Dynamic Programming / Math",
+      "desc": "Given n, calculate F(n) where F(0) = 0, F(1) = 1, and F(n) = F(n-1) + F(n-2).",
+      "con": "0 <= n <= 30",
+      "si": "4",
+      "so": "3",
+      "eo": "3",
+      "ht": "2\n---\n1\n===\n3\n---\n2\n===\n0\n---\n0",
+      "origId": "LC509"
+    },
+    {
+      "id": "E53",
+      "key": "DETECTCAPITAL",
+      "title": "Detect Capital",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Strings",
+      "desc": "Given a word S, return true if the usage of capitals in it is right (all uppercase, all lowercase, or only first letter capitalized), else false.",
+      "con": "1 <= |S| <= 100",
+      "si": "USA",
+      "so": "true",
+      "eo": "true",
+      "ht": "FlaG\n---\nfalse\n===\nleetcode\n---\ntrue",
+      "origId": "LC520"
+    },
+    {
+      "id": "E54",
+      "key": "DIAMETERBT",
+      "title": "Diameter of Binary Tree",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Trees / DFS",
+      "desc": "Given the level-order representation of a binary tree, return the length of the diameter (longest path between any two nodes in number of edges).",
+      "con": "1 <= nodes <= 10^4",
+      "si": "1 2 3 4 5",
+      "so": "3",
+      "eo": "3",
+      "ht": "1 2\n---\n1",
+      "origId": "LC543"
+    },
+    {
+      "id": "E55",
+      "key": "MAXAVGSUBA",
+      "title": "Maximum Average Subarray I",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Sliding Window",
+      "desc": "Read N and k on line 1, followed by N integers on line 2. Find a contiguous subarray of length k that has the maximum average value, and print it with up to 5 decimal places.",
+      "con": "1 <= k <= N <= 10^5",
+      "si": "6 4\n1 12 -5 -6 50 3",
+      "so": "12.75",
+      "eo": "12.75",
+      "ht": "1 1\n5\n---\n5",
+      "origId": "LC643"
+    },
+    {
+      "id": "E56",
+      "key": "SETMISMATCH",
+      "title": "Set Mismatch",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays / Hash Table",
+      "desc": "Given N and an array representing numbers from 1 to N with one number duplicated and one missing, output the duplicated number followed by the missing number separated by space.",
+      "con": "2 <= N <= 10^4",
+      "si": "4\n1 2 2 4",
+      "so": "2 3",
+      "eo": "2 3",
+      "ht": "2\n1 1\n---\n1 2",
+      "origId": "LC645"
+    },
+    {
+      "id": "E57",
+      "key": "BINARYALTBITS",
+      "title": "Binary Number with Alternating Bits",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Bit Manipulation",
+      "desc": "Given a positive integer n, check whether two adjacent bits in its binary representation always have different values. Print true or false.",
+      "con": "1 <= n <= 2^31 - 1",
+      "si": "5",
+      "so": "true",
+      "eo": "true",
+      "ht": "7\n---\nfalse\n===\n11\n---\nfalse",
+      "origId": "LC693"
+    },
+    {
+      "id": "E58",
+      "key": "BINSEARCH",
+      "title": "Binary Search",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Binary Search",
+      "desc": "Read N and target on line 1, followed by N sorted distinct integers. Return the 0-based index of target, or -1 if it does not exist.",
+      "con": "1 <= N <= 10^4",
+      "si": "6 9\n-1 0 3 5 9 12",
+      "so": "4",
+      "eo": "4",
+      "ht": "6 2\n-1 0 3 5 9 12\n---\n-1",
+      "origId": "LC704"
+    },
+    {
+      "id": "E59",
+      "key": "LEMONADE",
+      "title": "Lemonade Change",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Greedy",
+      "desc": "Each lemonade costs $5. Customers pay with $5, $10, or $20 bills. Given N and the sequence of bills, print true if you can provide every customer with correct change, else false.",
+      "con": "1 <= N <= 10^5",
+      "si": "5\n5 5 5 10 20",
+      "so": "true",
+      "eo": "true",
+      "ht": "5\n5 5 10 10 20\n---\nfalse",
+      "origId": "LC860"
+    },
+    {
+      "id": "E60",
+      "key": "BINARYGAP",
+      "title": "Binary Gap",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Bit Manipulation",
+      "desc": "Given a positive integer n, find and return the longest distance between any two adjacent 1's in the binary representation of n. If no two 1's exist, print 0.",
+      "con": "1 <= n <= 10^9",
+      "si": "22",
+      "so": "2",
+      "eo": "2",
+      "ht": "8\n---\n0\n===\n5\n---\n2",
+      "origId": "LC868"
+    },
+    {
+      "id": "E61",
+      "key": "MIDLINKEDLIST",
+      "title": "Middle of the Linked List",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Linked List / Two Pointers",
+      "desc": "Given N and a linked list of N numbers, output the list starting from the middle node to the end. (If two middle nodes, pick the second).",
+      "con": "1 <= N <= 100",
+      "si": "5\n1 2 3 4 5",
+      "so": "3 4 5",
+      "eo": "3 4 5",
+      "ht": "6\n1 2 3 4 5 6\n---\n4 5 6",
+      "origId": "LC876"
+    },
+    {
+      "id": "E62",
+      "key": "REMOVEOUTERPARENS",
+      "title": "Remove Outermost Parentheses",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Stack / Strings",
+      "desc": "Given a valid parentheses string S, split it into primitive valid strings, remove the outermost parentheses of each primitive string, and output the result.",
+      "con": "1 <= |S| <= 10^5",
+      "si": "(()())(())",
+      "so": "()()()",
+      "eo": "()()()",
+      "ht": "(()())(())(()(()))\n---\n()()()()(())",
+      "origId": "LC1021"
+    },
+    {
+      "id": "E63",
+      "key": "HEIGHTCHECKER",
+      "title": "Height Checker",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays / Sorting",
+      "desc": "Students are asked to stand in non-decreasing order of heights. Return the number of indices where the actual heights do not match the expected sorted order.",
+      "con": "1 <= N <= 100",
+      "si": "6\n1 1 4 2 1 3",
+      "so": "3",
+      "eo": "3",
+      "ht": "5\n5 1 2 3 4\n---\n5\n===\n5\n1 2 3 4 5\n---\n0",
+      "origId": "LC1051"
+    },
+    {
+      "id": "E64",
+      "key": "MINTIMEPOINTS",
+      "title": "Minimum Time Visiting All Points",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Geometry / Math",
+      "desc": "Given N 2D points, return the minimum time in seconds to visit all points in order (moving 1 unit horizontally, vertically, or diagonally takes 1 second).",
+      "con": "1 <= N <= 100",
+      "si": "3\n1 1\n3 4\n-1 0",
+      "so": "7",
+      "eo": "7",
+      "ht": "2\n3 2\n-2 2\n---\n5",
+      "origId": "LC1266"
+    },
+    {
+      "id": "E65",
+      "key": "BINLISTTOINT",
+      "title": "Convert Binary Number in a Linked List to Integer",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Linked List / Bit Manipulation",
+      "desc": "Given N and the binary digits (0 or 1) of a linked list, return the decimal value of the number in the linked list.",
+      "con": "1 <= N <= 30",
+      "si": "3\n1 0 1",
+      "so": "5",
+      "eo": "5",
+      "ht": "1\n0\n---\n0\n===\n15\n1 0 0 1 0 0 1 1 1 0 0 0 0 0 0\n---\n18880",
+      "origId": "LC1290"
+    },
+    {
+      "id": "E66",
+      "key": "CHECKSORTEDROT",
+      "title": "Check if Array Is Sorted and Rotated",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays",
+      "desc": "Given N and an integer array, return true if the array was originally sorted in non-decreasing order, then rotated some number of positions (including zero).",
+      "con": "1 <= N <= 100",
+      "si": "5\n3 4 5 1 2",
+      "so": "true",
+      "eo": "true",
+      "ht": "4\n2 1 3 4\n---\nfalse\n===\n3\n1 2 3\n---\ntrue",
+      "origId": "LC1752"
+    },
+    {
+      "id": "E67",
+      "key": "CONCATARRAY",
+      "title": "Concatenation of Array",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays",
+      "desc": "Given N and an array nums of length N, output an array ans of length 2N where ans is nums concatenated with itself.",
+      "con": "1 <= N <= 1000",
+      "si": "3\n1 2 1",
+      "so": "1 2 1 1 2 1",
+      "eo": "1 2 1 1 2 1",
+      "ht": "4\n1 3 2 1\n---\n1 3 2 1 1 3 2 1",
+      "origId": "LC1929"
+    },
+    {
+      "id": "E68",
+      "key": "EQUALOCCUR",
+      "title": "Check if All Characters Have Equal Number of Occurrences",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Strings / Hash Table",
+      "desc": "Given a string s, return true if all characters that appear in s have the same number of occurrences, else false.",
+      "con": "1 <= |s| <= 1000",
+      "si": "abacbc",
+      "so": "true",
+      "eo": "true",
+      "ht": "aaabb\n---\nfalse",
+      "origId": "LC1941"
+    },
+    {
+      "id": "E69",
+      "key": "SCORESTRING",
+      "title": "Score of a String",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Strings",
+      "desc": "The score of a string is the sum of the absolute difference between the ASCII values of adjacent characters. Print the score of string s.",
+      "con": "2 <= |s| <= 100",
+      "si": "hello",
+      "so": "13",
+      "eo": "13",
+      "ht": "zaz\n---\n50",
+      "origId": "LC3110"
+    },
+    {
+      "id": "E70",
+      "key": "TRANSFORMPARITY",
+      "title": "Transform Array by Parity",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays / Sorting",
+      "desc": "Given N and an array, replace each even number with 0 and each odd number with 1, then sort the array in non-decreasing order and print it.",
+      "con": "1 <= N <= 100",
+      "si": "4\n4 3 2 1",
+      "so": "0 0 1 1",
+      "eo": "0 0 1 1",
+      "ht": "3\n1 5 1\n---\n1 1 1",
+      "origId": "LC3467"
+    },
+    {
+      "id": "E71",
+      "key": "MINOPSDIVK",
+      "title": "Minimum Operations to Make Array Sum Divisible by K",
+      "diff": "Easy",
+      "pts": 400,
+      "cat": "Arrays / Math",
+      "desc": "Given N and K, followed by N integers, you can subtract 1 from any element. Output the minimum number of operations to make the sum divisible by K.",
+      "con": "1 <= N <= 1000, 1 <= K <= 1000",
+      "si": "3 5\n3 9 7",
+      "so": "4",
+      "eo": "4",
+      "ht": "2 3\n1 2\n---\n0",
+      "origId": "LC3512"
+    },
+    {
+      "id": "M1",
+      "key": "ADDTWONUMS",
+      "title": "Add Two Numbers",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Linked List / Math",
+      "desc": "You are given two non-empty linked lists representing two non-negative integers stored in reverse order. Add the two numbers and return the sum as a linked list in reverse order.",
+      "con": "1 <= N, M <= 100",
+      "si": "3 3\n2 4 3\n5 6 4",
+      "so": "7 0 8",
+      "eo": "7 0 8",
+      "ht": "1 1\n0\n0\n---\n0\n===\n7 4\n9 9 9 9 9 9 9\n9 9 9 9\n---\n8 9 9 9 0 0 0 1",
+      "origId": "LC2"
+    },
+    {
+      "id": "M2",
+      "key": "REVERSEINT",
+      "title": "Reverse Integer",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Math",
+      "desc": "Given a signed 32-bit integer x, return x with its digits reversed. If reversing x causes the value to go outside the 32-bit signed range [-2^31, 2^31 - 1], return 0.",
+      "con": "-2^31 <= x <= 2^31 - 1",
+      "si": "123",
+      "so": "321",
+      "eo": "321",
+      "ht": "-123\n---\n-321\n===\n120\n---\n21\n===\n1534236469\n---\n0",
+      "origId": "LC7"
+    },
+    {
+      "id": "M3",
+      "key": "CONTAINERWATER",
+      "title": "Container With Most Water",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Two Pointers / Greedy",
+      "desc": "Given N and an integer array height of length N, find two lines that together with the x-axis form a container, such that the container contains the most water. Output the max area.",
+      "con": "2 <= N <= 10^5",
+      "si": "9\n1 8 6 2 5 4 8 3 7",
+      "so": "49",
+      "eo": "49",
+      "ht": "2\n1 1\n---\n1",
+      "origId": "LC11"
+    },
+    {
+      "id": "M4",
+      "key": "REMOVENTHNODE",
+      "title": "Remove Nth Node From End of List",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Linked List / Two Pointers",
+      "desc": "Given N and k on line 1, followed by a linked list of N numbers on line 2, remove the k-th node from the end of the list and print the remaining list.",
+      "con": "1 <= k <= N <= 30",
+      "si": "5 2\n1 2 3 4 5",
+      "so": "1 2 3 5",
+      "eo": "1 2 3 5",
+      "ht": "1 1\n1\n---\nempty\n===\n2 1\n1 2\n---\n1",
+      "origId": "LC19"
+    },
+    {
+      "id": "M5",
+      "key": "SEARCHROTATED",
+      "title": "Search in Rotated Sorted Array",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Binary Search",
+      "desc": "Given N and target on line 1, followed by a rotated sorted array of distinct integers, return the 0-based index of target, or -1 if not in the array.",
+      "con": "1 <= N <= 5000",
+      "si": "7 0\n4 5 6 7 0 1 2",
+      "so": "4",
+      "eo": "4",
+      "ht": "7 3\n4 5 6 7 0 1 2\n---\n-1",
+      "origId": "LC33"
+    },
+    {
+      "id": "M6",
+      "key": "MAXSUBARRAY",
+      "title": "Maximum Subarray",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Dynamic Programming / Kadane",
+      "desc": "Given N and an integer array nums, find the subarray with the largest sum, and return its sum.",
+      "con": "1 <= N <= 10^5",
+      "si": "9\n-2 1 -3 4 -1 2 1 -5 4",
+      "so": "6",
+      "eo": "6",
+      "ht": "1\n1\n---\n1\n===\n5\n5 4 -1 7 8\n---\n23",
+      "origId": "LC53"
+    },
+    {
+      "id": "M7",
+      "key": "SORTCOLORS",
+      "title": "Sort Colors",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Two Pointers / Dutch National Flag",
+      "desc": "Given N and an array nums with N objects colored red (0), white (1), or blue (2), sort them in-place so that objects of the same color are adjacent.",
+      "con": "1 <= N <= 300",
+      "si": "6\n2 0 2 1 1 0",
+      "so": "0 0 1 1 2 2",
+      "eo": "0 0 1 1 2 2",
+      "ht": "3\n2 0 1\n---\n0 1 2",
+      "origId": "LC75"
+    },
+    {
+      "id": "M8",
+      "key": "REVERSELIST2",
+      "title": "Reverse Linked List II",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Linked List",
+      "desc": "Read N, left, right on line 1, then N numbers on line 2. Reverse the nodes of the list from position left to position right (1-indexed), and print the list.",
+      "con": "1 <= left <= right <= N <= 500",
+      "si": "5 2 4\n1 2 3 4 5",
+      "so": "1 4 3 2 5",
+      "eo": "1 4 3 2 5",
+      "ht": "1 1 1\n5\n---\n5",
+      "origId": "LC92"
+    },
+    {
+      "id": "M9",
+      "key": "VALIDATEBST",
+      "title": "Validate Binary Search Tree",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Trees / DFS",
+      "desc": "Given the level-order representation of a binary tree, print true if it is a valid binary search tree (BST), and false otherwise.",
+      "con": "1 <= nodes <= 10^4",
+      "si": "2 1 3",
+      "so": "true",
+      "eo": "true",
+      "ht": "5 1 4 null null 3 6\n---\nfalse",
+      "origId": "LC98"
+    },
+    {
+      "id": "M10",
+      "key": "ZIGZAGLEVEL",
+      "title": "Binary Tree Zigzag Level Order Traversal",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Trees / BFS",
+      "desc": "Given a binary tree, return the zigzag level order traversal (alternating left-to-right and right-to-left) of its nodes' values, printing each level on a new line.",
+      "con": "0 <= nodes <= 2000",
+      "si": "3 9 20 null null 15 7",
+      "so": "3\n20 9\n15 7",
+      "eo": "3\n20 9\n15 7",
+      "ht": "1\n---\n1",
+      "origId": "LC103"
+    },
+    {
+      "id": "M11",
+      "key": "PATHSUM2",
+      "title": "Path Sum II",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Trees / Backtracking",
+      "desc": "Given targetSum and a binary tree, output all root-to-leaf paths where sum equals targetSum. Output each path on a new line.",
+      "con": "-1000 <= targetSum <= 1000",
+      "si": "22\n5 4 8 11 null 13 4 7 2 null null 5 1",
+      "so": "5 4 11 2\n5 8 4 5",
+      "eo": "5 4 11 2\n5 8 4 5",
+      "ht": "5\n1 2\n---\nempty",
+      "origId": "LC113"
+    },
+    {
+      "id": "M12",
+      "key": "LINKEDCYCLE2",
+      "title": "Linked List Cycle II",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Linked List / Two Pointers",
+      "desc": "Given a linked list with pos (where tail points to), return the 0-based node index where the cycle begins. If no cycle, output -1.",
+      "con": "0 <= N <= 10^4",
+      "si": "4 1\n3 2 0 -4",
+      "so": "1",
+      "eo": "1",
+      "ht": "1 -1\n1\n---\n-1",
+      "origId": "LC142"
+    },
+    {
+      "id": "M13",
+      "key": "REORDERLIST",
+      "title": "Reorder List",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Linked List / Two Pointers",
+      "desc": "Given N and a linked list L0 -> L1 -> ... -> Ln, reorder it to L0 -> Ln -> L1 -> Ln-1 -> L2 -> Ln-2... and print the resulting sequence.",
+      "con": "1 <= N <= 5 * 10^4",
+      "si": "4\n1 2 3 4",
+      "so": "1 4 2 3",
+      "eo": "1 4 2 3",
+      "ht": "5\n1 2 3 4 5\n---\n1 5 2 4 3",
+      "origId": "LC143"
+    },
+    {
+      "id": "M14",
+      "key": "FINDPEAK",
+      "title": "Find Peak Element",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Binary Search",
+      "desc": "A peak element is an element that is strictly greater than its neighbors. Given N and nums, find any peak element and print its 0-based index.",
+      "con": "1 <= N <= 1000",
+      "si": "4\n1 2 3 1",
+      "so": "2",
+      "eo": "2",
+      "ht": "7\n1 2 1 3 5 6 4\n---\n5",
+      "origId": "LC162"
+    },
+    {
+      "id": "M15",
+      "key": "TWOSUMSORTED",
+      "title": "Two Sum II – Input Array Is Sorted",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Two Pointers / Binary Search",
+      "desc": "Given N and target, followed by a 1-indexed sorted array of N integers, find the two numbers such that they add up to target. Output the 1-based indices.",
+      "con": "2 <= N <= 3 * 10^4",
+      "si": "4 9\n2 7 11 15",
+      "so": "1 2",
+      "eo": "1 2",
+      "ht": "3 6\n2 3 4\n---\n1 3",
+      "origId": "LC167"
+    },
+    {
+      "id": "M16",
+      "key": "ROTATEARRAY",
+      "title": "Rotate Array",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Arrays / Two Pointers",
+      "desc": "Given N and k on line 1, followed by N integers on line 2, rotate the array to the right by k steps. Print the rotated array.",
+      "con": "1 <= N <= 10^5, 0 <= k <= 10^5",
+      "si": "7 3\n1 2 3 4 5 6 7",
+      "so": "5 6 7 1 2 3 4",
+      "eo": "5 6 7 1 2 3 4",
+      "ht": "4 2\n-1 -100 3 99\n---\n3 99 -1 -100",
+      "origId": "LC189"
+    },
+    {
+      "id": "M17",
+      "key": "RIGHTSIDEVIEW",
+      "title": "Binary Tree Right Side View",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Trees / BFS",
+      "desc": "Given the level-order representation of a binary tree, imagine yourself standing on the right side of it; return the values of the nodes you can see ordered from top to bottom.",
+      "con": "0 <= nodes <= 100",
+      "si": "1 2 3 null 5 null 4",
+      "so": "1 3 4",
+      "eo": "1 3 4",
+      "ht": "1 null 3\n---\n1 3",
+      "origId": "LC199"
+    },
+    {
+      "id": "M18",
+      "key": "COUNTCOMPLETENODES",
+      "title": "Count Complete Tree Nodes",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Trees / Binary Search",
+      "desc": "Given the root of a complete binary tree in level-order, return the total number of nodes in the tree in less than O(n) time.",
+      "con": "0 <= nodes <= 5 * 10^4",
+      "si": "1 2 3 4 5 6",
+      "so": "6",
+      "eo": "6",
+      "ht": "1\n---\n1",
+      "origId": "LC222"
+    },
+    {
+      "id": "M19",
+      "key": "DELETENODELIST",
+      "title": "Delete Node in a Linked List",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Linked List",
+      "desc": "Read N and val on line 1, followed by N distinct integers on line 2. Delete the node with value val from the linked list and print the resulting sequence.",
+      "con": "2 <= N <= 1000",
+      "si": "4 5\n4 5 1 9",
+      "so": "4 1 9",
+      "eo": "4 1 9",
+      "ht": "4 1\n4 5 1 9\n---\n4 5 9",
+      "origId": "LC237"
+    },
+    {
+      "id": "M20",
+      "key": "TOPKFREQ",
+      "title": "Top K Frequent Elements",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Heap / Hash Table",
+      "desc": "Given N and k on line 1, followed by an integer array of size N on line 2, return the k most frequent elements in descending order of frequency.",
+      "con": "1 <= k <= N <= 10^5",
+      "si": "6 2\n1 1 1 2 2 3",
+      "so": "1 2",
+      "eo": "1 2",
+      "ht": "1 1\n1\n---\n1",
+      "origId": "LC347"
+    },
+    {
+      "id": "M21",
+      "key": "INFECTBT",
+      "title": "Amount of Time for Binary Tree to Be Infected",
+      "diff": "Medium",
+      "pts": 650,
+      "cat": "Trees / BFS / Graphs",
+      "desc": "Read start node on line 1, followed by level-order tree on line 2. At minute 0, the node start is infected. Each minute infection spreads to adjacent nodes. Output minutes needed to infect entire tree.",
+      "con": "1 <= nodes <= 10^5",
+      "si": "3\n1 5 3 null 4 10 6 9 2",
+      "so": "4",
+      "eo": "4",
+      "ht": "1\n1\n---\n0",
+      "origId": "LC2385"
+    },
+    {
+      "id": "H1",
+      "key": "MEDIAN2ARRAYS",
+      "title": "Median of Two Sorted Arrays",
+      "diff": "Hard",
+      "pts": 800,
+      "cat": "Binary Search / Divide & Conquer",
+      "desc": "Given two sorted arrays nums1 of size m and nums2 of size n, return the median of the two sorted arrays with up to 5 decimal places.",
+      "con": "0 <= m, n <= 1000, 1 <= m + n <= 2000",
+      "si": "2 1\n1 3\n2",
+      "so": "2.00000",
+      "eo": "2.00000",
+      "ht": "2 2\n1 2\n3 4\n---\n2.50000\n===\n0 1\n\n1\n---\n1.00000",
+      "origId": "LC4"
+    }
+  ],
+  "problemPrices": {},
+  "teams": {
+    "SYNORA": {
+      "id": "SYNORA",
+      "name": "SYNORA",
+      "size": 1,
+      "captainId": "SYNORA-001-M01",
+      "captainName": "Mohd Salman",
+      "members": [
+        {
+          "memberId": "SYNORA-001-M01",
+          "name": "Mohd Salman",
+          "isCaptain": true,
+          "rollNo": "24261A0537",
+          "phone": "6302530236",
+          "email": "mohammedsalman080405@gmail.com",
+          "college": "MGIT"
+        }
+      ],
+      "passwordHash": "600fc0b7d3f7c0a4ba2b68aec0d45ff8:3ef04f94259ed162c6da02bad7117ed1de7e9ef91d0a92783a8cc0a7f024bc58f98d7493bee6b0bbc30acc855b684389dba9229fda1337d2849299e2874e19e4",
+      "balance": 1000,
+      "unlocked": [],
+      "unlockedCards": [],
+      "solved": [],
+      "problemStatuses": {},
+      "revealedHints": {},
+      "hintPassesCount": 0,
+      "sabotageCardsCount": 0,
+      "transactions": [
+        {
+          "id": "TXN-ADM-1791825559578-hy94",
+          "type": "ADMIN_UNLOCK",
+          "teamName": "SYNORA",
+          "problemId": "E1",
+          "problemTitle": "Two Sum",
+          "bidPrice": 150,
+          "bidAmount": 150,
+          "price": 150,
+          "previousBalance": 1000,
+          "remainingBalance": 850,
+          "status": "UNLOCKED",
+          "timestamp": "2026-10-12T17:19:19.578Z",
+          "displayTime": "10:49 PM"
+        },
+        {
+          "id": "TXN-1791824172090-1RLG3",
+          "teamId": "SYNORA",
+          "teamName": "SYNORA",
+          "problemId": "E2",
+          "problemTitle": "Palindrome Number",
+          "bidAmount": 100,
+          "price": 100,
+          "purchasedBy": "SYNORA-01",
+          "purchasedByName": "Team Member",
+          "remainingBalance": 900,
+          "purchaseTime": "2026-10-12T16:56:12.090Z",
+          "displayTime": "10:26 PM"
+        }
+      ],
+      "score": 0,
+      "wrong": 0,
+      "violations": [],
+      "isLocked": false,
+      "lockReason": "",
+      "attempts": [],
+      "createdAt": "2026-10-12T16:05:31.969Z",
+      "frozenUntil": 0,
+      "currentEventId": null
+    },
+    "CyberKnights": {
+      "id": "CyberKnights",
+      "name": "CyberKnights",
+      "size": 2,
+      "captainId": "CYBERKNI-001-M01",
+      "captainName": "Arjun Rao",
+      "members": [
+        {
+          "memberId": "CYBERKNI-001-M01",
+          "name": "Arjun Rao",
+          "isCaptain": true,
+          "rollNo": "",
+          "phone": "+91 9876543210",
+          "email": "arjun@example.com",
+          "college": ""
+        },
+        {
+          "memberId": "CYBERKNI-001-M02",
+          "name": "Dev Sharma",
+          "isCaptain": false,
+          "rollNo": "",
+          "phone": "+91 9876543211",
+          "email": "dev@example.com",
+          "college": ""
+        }
+      ],
+      "passwordHash": "a99e0455e44c21641b42f3d1394c13bc:b8602297e91a038c446826e10f13ebd4b3f831f17cd6d5e7cd313735a7c2883c01dc3eba9524164902a6e0794a408560262f528fd9b20be34abb9b424fccec03",
+      "balance": 1000,
+      "unlocked": [],
+      "unlockedCards": [],
+      "solved": [],
+      "problemStatuses": {},
+      "revealedHints": {},
+      "hintPassesCount": 0,
+      "sabotageCardsCount": 0,
+      "transactions": [
+        {
+          "id": "TXN-ADM-1791827049381-e55p",
+          "type": "ADMIN_UNLOCK",
+          "teamName": "CyberKnights",
+          "problemId": "E70",
+          "problemTitle": "Transform Array by Parity",
+          "bidPrice": 200,
+          "bidAmount": 200,
+          "price": 200,
+          "previousBalance": 1000,
+          "remainingBalance": 800,
+          "status": "UNLOCKED",
+          "timestamp": "2026-10-12T17:44:09.381Z",
+          "displayTime": "11:14 PM"
+        }
+      ],
+      "score": 0,
+      "wrong": 0,
+      "violations": [],
+      "isLocked": false,
+      "lockReason": "",
+      "attempts": [],
+      "createdAt": "2026-10-12T17:43:58.790Z",
+      "currentEventId": null,
+      "frozenUntil": 0
+    },
+    "AlphaTeam": {
+      "id": "AlphaTeam",
+      "name": "AlphaTeam",
+      "size": 1,
+      "captainId": "ALPHATEA-001-M01",
+      "captainName": "Alpha Leader",
+      "members": [
+        {
+          "memberId": "ALPHATEA-001-M01",
+          "name": "Alpha Leader",
+          "isCaptain": true,
+          "rollNo": "",
+          "phone": "+91 9876543210",
+          "email": "alpha@test.com",
+          "college": ""
+        }
+      ],
+      "passwordHash": "dc2f489c78f82f1091cb8d0fc274f305:08683ae5465f7b70fcabc74930852c5c7272597541f01495b3dd5aea76f1106e799366c858e75a7e746c2e8a305718b7a8bc79a4238f772641f36890614b794c",
+      "balance": 1000,
+      "unlocked": [],
+      "unlockedCards": [],
+      "solved": [],
+      "problemStatuses": {},
+      "revealedHints": {},
+      "hintPassesCount": 0,
+      "sabotageCardsCount": 0,
+      "transactions": [],
+      "score": 0,
+      "wrong": 0,
+      "violations": [],
+      "isLocked": false,
+      "lockReason": "",
+      "attempts": [],
+      "createdAt": "2026-10-12T18:22:04.583Z",
+      "currentEventId": null,
+      "frozenUntil": 0,
+      "problemWrong": {
+        "E1": 6
+      },
+      "lastScoreTime": 1791829590508,
+      "rawScore": 590,
+      "totalProblemScores": 600,
+      "totalWrongPenalty": 10
+    },
+    "BetaTeam": {
+      "id": "BetaTeam",
+      "name": "BetaTeam",
+      "size": 1,
+      "captainId": "BETATEAM-001-M01",
+      "captainName": "Beta Leader",
+      "members": [
+        {
+          "memberId": "BETATEAM-001-M01",
+          "name": "Beta Leader",
+          "isCaptain": true,
+          "rollNo": "",
+          "phone": "+91 9876543211",
+          "email": "beta@test.com",
+          "college": ""
+        }
+      ],
+      "passwordHash": "370be319e691acb3aec74b7e7ebbca02:8a8b66fa4018b0f0d974de795b6769c12544f81227f660dad68ac87c4983476063f62fa85236ee321618662b8d5664c62b2769be4e9a59740ee85f0a956c8578",
+      "balance": 1000,
+      "unlocked": [],
+      "unlockedCards": [],
+      "solved": [],
+      "problemStatuses": {},
+      "revealedHints": {},
+      "hintPassesCount": 0,
+      "sabotageCardsCount": 0,
+      "transactions": [],
+      "score": 0,
+      "wrong": 0,
+      "violations": [],
+      "isLocked": false,
+      "lockReason": "",
+      "attempts": [],
+      "createdAt": "2026-10-12T18:22:04.606Z",
+      "currentEventId": null,
+      "frozenUntil": 0,
+      "problemWrong": {},
+      "lastScoreTime": 1791829590507,
+      "rawScore": 200,
+      "totalProblemScores": 200,
+      "totalWrongPenalty": 0
+    },
+    "OmegaTesters": {
+      "name": "OmegaTesters",
+      "captainName": "Alpha",
+      "size": 2,
+      "score": 410,
+      "balance": 400,
+      "solved": [
+        "LC1"
+      ],
+      "unlocked": [
+        "LC1"
+      ],
+      "violations": [],
+      "transactions": [
+        {
+          "id": "TXN-AUC-BONUS-1791891625516-CW6P",
+          "type": "AUCTION_BONUS",
+          "teamName": "OmegaTesters",
+          "problemId": "AUCTION_FINALIZE",
+          "problemTitle": "Auction ByteCoin Conversion Bonus",
+          "cardType": "BONUS",
+          "bidPrice": 0,
+          "bidAmount": 0,
+          "price": 0,
+          "previousBalance": 400,
+          "remainingBalance": 400,
+          "bonusPoints": 40,
+          "previousScore": 370,
+          "newScore": 410,
+          "status": "AWARDED",
+          "timestamp": "2026-10-13T11:40:25.516Z",
+          "displayTime": "05:10 PM"
+        }
+      ],
+      "members": [
+        {
+          "name": "Alpha",
+          "memberId": "T01-M01"
+        }
+      ],
+      "bytecoinBonus": 40,
+      "auctionBonusAwarded": true,
+      "auctionBonusAwardedAt": "2026-10-13T11:40:25.516Z",
+      "lastScoreTime": 1791891625516
+    }
+  },
+  "registrations": {},
+  "eventState": {
+    "status": "EVENT_LIVE",
+    "startedAt": "2026-10-13T07:32:24.525Z",
+    "endedAt": null,
+    "currentEventId": "EVT-MV6D5CUK",
+    "currentEventName": "QUBIT Code Auctioneer",
+    "participatingTeams": [],
+    "auctionStatus": "AUCTION_ACTIVE",
+    "auctionEnded": false,
+    "isBiddingActive": true,
+    "auctionEndedAt": null
+  },
+  "archivedEvents": [
+    {
+      "id": "EVT-MV5IO3RU",
+      "name": "QUBIT Grand Finals",
+      "startedAt": "2026-10-12T17:19:11.131Z",
+      "endedAt": "2026-10-12T17:19:24.728Z",
+      "participatingTeams": [
+        "SYNORA"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "SYNORA",
+          "captainName": "Mohd Salman",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 850,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        }
+      ],
+      "teamSnapshots": {
+        "SYNORA": {
+          "score": 0,
+          "balance": 850,
+          "solved": [],
+          "unlocked": [
+            "E1"
+          ],
+          "wrong": 0,
+          "problemStatuses": {
+            "E1": {
+              "status": "UNLOCKED",
+              "unlockedBy": "ADMIN",
+              "unlockedByName": "Administrator",
+              "unlockedAt": "2026-10-12T17:19:19.578Z",
+              "bidPrice": 150
+            }
+          }
+        }
+      },
+      "transactions": [
+        {
+          "id": "TXN-ADM-1791825559578-hy94",
+          "type": "ADMIN_UNLOCK",
+          "teamName": "SYNORA",
+          "problemId": "E1",
+          "problemTitle": "Two Sum",
+          "bidPrice": 150,
+          "bidAmount": 150,
+          "price": 150,
+          "previousBalance": 1000,
+          "remainingBalance": 850,
+          "status": "UNLOCKED",
+          "timestamp": "2026-10-12T17:19:19.578Z",
+          "displayTime": "10:49 PM"
+        },
+        {
+          "id": "TXN-1791824172090-1RLG3",
+          "teamId": "SYNORA",
+          "teamName": "SYNORA",
+          "problemId": "E2",
+          "problemTitle": "Palindrome Number",
+          "bidAmount": 100,
+          "price": 100,
+          "purchasedBy": "SYNORA-01",
+          "purchasedByName": "Team Member",
+          "remainingBalance": 900,
+          "purchaseTime": "2026-10-12T16:56:12.090Z",
+          "displayTime": "10:26 PM"
+        }
+      ],
+      "unlockHistory": [
+        {
+          "id": "TXN-ADM-1791825559578-hy94",
+          "type": "ADMIN_UNLOCK",
+          "teamName": "SYNORA",
+          "problemId": "E1",
+          "problemTitle": "Two Sum",
+          "bidPrice": 150,
+          "bidAmount": 150,
+          "price": 150,
+          "previousBalance": 1000,
+          "remainingBalance": 850,
+          "status": "UNLOCKED",
+          "timestamp": "2026-10-12T17:19:19.578Z",
+          "displayTime": "10:49 PM"
+        }
+      ]
+    },
+    {
+      "id": "EVT-MV5IOM2E",
+      "name": "QUBIT Next Session",
+      "startedAt": "2026-10-12T17:19:34.839Z",
+      "endedAt": "2026-10-12T17:20:49.541Z",
+      "participatingTeams": [
+        "SYNORA"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "SYNORA",
+          "captainName": "Mohd Salman",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        }
+      ],
+      "teamSnapshots": {
+        "SYNORA": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        }
+      },
+      "transactions": [
+        {
+          "id": "TXN-ADM-1791825559578-hy94",
+          "type": "ADMIN_UNLOCK",
+          "teamName": "SYNORA",
+          "problemId": "E1",
+          "problemTitle": "Two Sum",
+          "bidPrice": 150,
+          "bidAmount": 150,
+          "price": 150,
+          "previousBalance": 1000,
+          "remainingBalance": 850,
+          "status": "UNLOCKED",
+          "timestamp": "2026-10-12T17:19:19.578Z",
+          "displayTime": "10:49 PM"
+        },
+        {
+          "id": "TXN-1791824172090-1RLG3",
+          "teamId": "SYNORA",
+          "teamName": "SYNORA",
+          "problemId": "E2",
+          "problemTitle": "Palindrome Number",
+          "bidAmount": 100,
+          "price": 100,
+          "purchasedBy": "SYNORA-01",
+          "purchasedByName": "Team Member",
+          "remainingBalance": 900,
+          "purchaseTime": "2026-10-12T16:56:12.090Z",
+          "displayTime": "10:26 PM"
+        }
+      ],
+      "unlockHistory": [
+        {
+          "id": "TXN-ADM-1791825559578-hy94",
+          "type": "ADMIN_UNLOCK",
+          "teamName": "SYNORA",
+          "problemId": "E1",
+          "problemTitle": "Two Sum",
+          "bidPrice": 150,
+          "bidAmount": 150,
+          "price": 150,
+          "previousBalance": 1000,
+          "remainingBalance": 850,
+          "status": "UNLOCKED",
+          "timestamp": "2026-10-12T17:19:19.578Z",
+          "displayTime": "10:49 PM"
+        }
+      ]
+    },
+    {
+      "id": "EVT-MV5J2N2W",
+      "name": "QUBIT Code Auctioneer",
+      "startedAt": "2026-10-12T17:30:29.337Z",
+      "endedAt": "2026-10-12T17:30:34.017Z",
+      "participatingTeams": [
+        "SYNORA"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "SYNORA",
+          "captainName": "Mohd Salman",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        }
+      ],
+      "teamSnapshots": {
+        "SYNORA": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        }
+      },
+      "transactions": [
+        {
+          "id": "TXN-ADM-1791825559578-hy94",
+          "type": "ADMIN_UNLOCK",
+          "teamName": "SYNORA",
+          "problemId": "E1",
+          "problemTitle": "Two Sum",
+          "bidPrice": 150,
+          "bidAmount": 150,
+          "price": 150,
+          "previousBalance": 1000,
+          "remainingBalance": 850,
+          "status": "UNLOCKED",
+          "timestamp": "2026-10-12T17:19:19.578Z",
+          "displayTime": "10:49 PM"
+        },
+        {
+          "id": "TXN-1791824172090-1RLG3",
+          "teamId": "SYNORA",
+          "teamName": "SYNORA",
+          "problemId": "E2",
+          "problemTitle": "Palindrome Number",
+          "bidAmount": 100,
+          "price": 100,
+          "purchasedBy": "SYNORA-01",
+          "purchasedByName": "Team Member",
+          "remainingBalance": 900,
+          "purchaseTime": "2026-10-12T16:56:12.090Z",
+          "displayTime": "10:26 PM"
+        }
+      ],
+      "unlockHistory": [
+        {
+          "id": "TXN-ADM-1791825559578-hy94",
+          "type": "ADMIN_UNLOCK",
+          "teamName": "SYNORA",
+          "problemId": "E1",
+          "problemTitle": "Two Sum",
+          "bidPrice": 150,
+          "bidAmount": 150,
+          "price": 150,
+          "previousBalance": 1000,
+          "remainingBalance": 850,
+          "status": "UNLOCKED",
+          "timestamp": "2026-10-12T17:19:19.578Z",
+          "displayTime": "10:49 PM"
+        }
+      ]
+    },
+    {
+      "id": "EVT-MV5JK2B4",
+      "name": "Test Event Session 1",
+      "startedAt": "2026-10-12T17:44:02.224Z",
+      "endedAt": "2026-10-12T17:44:18.604Z",
+      "participatingTeams": [
+        "CyberKnights"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "CyberKnights",
+          "captainName": "Arjun Rao",
+          "size": 2,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 800,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        }
+      ],
+      "teamSnapshots": {
+        "CyberKnights": {
+          "score": 0,
+          "balance": 800,
+          "solved": [],
+          "unlocked": [
+            "E70"
+          ],
+          "wrong": 0,
+          "problemStatuses": {
+            "E70": {
+              "status": "UNLOCKED",
+              "unlockedBy": "ADMIN",
+              "unlockedByName": "Administrator",
+              "unlockedAt": "2026-10-12T17:44:09.381Z",
+              "bidPrice": 200
+            }
+          }
+        }
+      },
+      "transactions": [
+        {
+          "id": "TXN-ADM-1791827049381-e55p",
+          "type": "ADMIN_UNLOCK",
+          "teamName": "CyberKnights",
+          "problemId": "E70",
+          "problemTitle": "Transform Array by Parity",
+          "bidPrice": 200,
+          "bidAmount": 200,
+          "price": 200,
+          "previousBalance": 1000,
+          "remainingBalance": 800,
+          "status": "UNLOCKED",
+          "timestamp": "2026-10-12T17:44:09.381Z",
+          "displayTime": "11:14 PM"
+        }
+      ],
+      "unlockHistory": [
+        {
+          "id": "TXN-ADM-1791827049381-e55p",
+          "type": "ADMIN_UNLOCK",
+          "teamName": "CyberKnights",
+          "problemId": "E70",
+          "problemTitle": "Transform Array by Parity",
+          "bidPrice": 200,
+          "bidAmount": 200,
+          "price": 200,
+          "previousBalance": 1000,
+          "remainingBalance": 800,
+          "status": "UNLOCKED",
+          "timestamp": "2026-10-12T17:44:09.381Z",
+          "displayTime": "11:14 PM"
+        }
+      ]
+    },
+    {
+      "id": "EVT-MV5JKOO3",
+      "name": "Test Event Session 2",
+      "startedAt": "2026-10-12T17:44:31.203Z",
+      "endedAt": "2026-10-12T17:45:16.425Z",
+      "participatingTeams": [
+        "CyberKnights"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "CyberKnights",
+          "captainName": "Arjun Rao",
+          "size": 2,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        }
+      ],
+      "teamSnapshots": {
+        "CyberKnights": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        }
+      },
+      "transactions": [],
+      "unlockHistory": []
+    },
+    {
+      "id": "EVT-MV5JN3EV",
+      "name": "QUBIT Code Auctioneer",
+      "startedAt": "2026-10-12T17:46:23.625Z",
+      "endedAt": "2026-10-12T17:46:31.574Z",
+      "participatingTeams": [
+        "SYNORA"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "SYNORA",
+          "captainName": "Mohd Salman",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        }
+      ],
+      "teamSnapshots": {
+        "SYNORA": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        }
+      },
+      "transactions": [],
+      "unlockHistory": []
+    },
+    {
+      "id": "EVT-MV5KYVGK",
+      "name": "Test Scoring Championship",
+      "startedAt": "2026-10-12T18:23:32.804Z",
+      "endedAt": "2026-10-12T18:25:09.315Z",
+      "participatingTeams": [
+        "AlphaTeam",
+        "BetaTeam"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "AlphaTeam",
+          "captainName": "Alpha Leader",
+          "size": 1,
+          "score": 590,
+          "solvedCount": 2,
+          "solved": [
+            "E1",
+            "H1"
+          ],
+          "balance": 1000,
+          "wrongAttempts": 2,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        },
+        {
+          "name": "BetaTeam",
+          "captainName": "Beta Leader",
+          "size": 1,
+          "score": 200,
+          "solvedCount": 1,
+          "solved": [
+            "E1"
+          ],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 2
+        }
+      ],
+      "teamSnapshots": {
+        "AlphaTeam": {
+          "score": 590,
+          "balance": 1000,
+          "solved": [
+            "E1",
+            "H1"
+          ],
+          "unlocked": [],
+          "wrong": 2,
+          "problemStatuses": {
+            "E1": {
+              "status": "SOLVED",
+              "workingBy": "AlphaTeam-01",
+              "workingByName": "Team Member",
+              "updatedAt": "2026-10-12T18:23:32.806Z",
+              "baseScore": 200,
+              "difficulty": "Easy",
+              "wrongSubmissions": 2,
+              "wrongPenalty": 10,
+              "solvedBy": "AlphaTeam-01",
+              "solvedByName": "Team Member",
+              "solvedAt": "2026-10-12T18:23:32.809Z",
+              "timeComplexity": "O(1)",
+              "spaceComplexity": "O(1)",
+              "timeDeduction": 0,
+              "spaceDeduction": 0,
+              "complexityAdjustedScore": 200,
+              "reviewStatus": "ADMIN_VERIFIED",
+              "reason": "Admin reviewed: Time O(1), Space O(1)",
+              "finalProblemScore": 200
+            },
+            "H1": {
+              "status": "SOLVED",
+              "solvedBy": "AlphaTeam-01",
+              "solvedByName": "Team Member",
+              "solvedAt": "2026-10-12T18:23:32.814Z",
+              "baseScore": 400,
+              "difficulty": "Hard",
+              "timeComplexity": "O(1)",
+              "spaceComplexity": "O(1)",
+              "timeDeduction": 0,
+              "spaceDeduction": 0,
+              "complexityAdjustedScore": 400,
+              "wrongSubmissions": 0,
+              "wrongPenalty": 0,
+              "reviewStatus": "AUTOMATED",
+              "reason": "Constant time O(1): no loops or recursive calls detected; direct calculation or lookup. | Auxiliary Space: Constant O(1) auxiliary space: only scalar variables and pointers allocated in memory.",
+              "finalProblemScore": 400
+            }
+          }
+        },
+        "BetaTeam": {
+          "score": 200,
+          "balance": 1000,
+          "solved": [
+            "E1"
+          ],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {
+            "E1": {
+              "status": "SOLVED",
+              "solvedBy": "BetaTeam-01",
+              "solvedByName": "Team Member",
+              "solvedAt": "2026-10-12T18:23:32.813Z",
+              "baseScore": 200,
+              "difficulty": "Easy",
+              "timeComplexity": "O(1)",
+              "spaceComplexity": "O(1)",
+              "timeDeduction": 0,
+              "spaceDeduction": 0,
+              "complexityAdjustedScore": 200,
+              "wrongSubmissions": 0,
+              "wrongPenalty": 0,
+              "reviewStatus": "AUTOMATED",
+              "reason": "Constant time O(1): no loops or recursive calls detected; direct calculation or lookup. | Auxiliary Space: Constant O(1) auxiliary space: only scalar variables and pointers allocated in memory.",
+              "finalProblemScore": 200
+            }
+          }
+        }
+      },
+      "transactions": [],
+      "unlockHistory": []
+    },
+    {
+      "id": "EVT-MV5L2OKJ",
+      "name": "Test Scoring Championship",
+      "startedAt": "2026-10-12T18:26:30.500Z",
+      "endedAt": "2026-10-12T18:26:54.587Z",
+      "participatingTeams": [
+        "AlphaTeam",
+        "BetaTeam"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "AlphaTeam",
+          "captainName": "Alpha Leader",
+          "size": 1,
+          "score": 590,
+          "solvedCount": 2,
+          "solved": [
+            "E1",
+            "H1"
+          ],
+          "balance": 1000,
+          "wrongAttempts": 2,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        },
+        {
+          "name": "BetaTeam",
+          "captainName": "Beta Leader",
+          "size": 1,
+          "score": 200,
+          "solvedCount": 1,
+          "solved": [
+            "E1"
+          ],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 2
+        }
+      ],
+      "teamSnapshots": {
+        "AlphaTeam": {
+          "score": 590,
+          "balance": 1000,
+          "solved": [
+            "E1",
+            "H1"
+          ],
+          "unlocked": [],
+          "wrong": 2,
+          "problemStatuses": {
+            "E1": {
+              "status": "SOLVED",
+              "workingBy": "AlphaTeam-01",
+              "workingByName": "Team Member",
+              "updatedAt": "2026-10-12T18:26:30.501Z",
+              "baseScore": 200,
+              "difficulty": "Easy",
+              "wrongSubmissions": 6,
+              "wrongPenalty": 30,
+              "solvedBy": "AlphaTeam-01",
+              "solvedByName": "Team Member",
+              "solvedAt": "2026-10-12T18:26:30.502Z",
+              "timeComplexity": "O(1)",
+              "spaceComplexity": "O(1)",
+              "timeDeduction": 0,
+              "spaceDeduction": 0,
+              "complexityAdjustedScore": 200,
+              "reviewStatus": "ADMIN_VERIFIED",
+              "reason": "Admin reviewed: Time O(1), Space O(1)",
+              "finalProblemScore": 200
+            },
+            "H1": {
+              "status": "SOLVED",
+              "solvedBy": "AlphaTeam-01",
+              "solvedByName": "Team Member",
+              "solvedAt": "2026-10-12T18:26:30.508Z",
+              "baseScore": 400,
+              "difficulty": "Hard",
+              "timeComplexity": "O(1)",
+              "spaceComplexity": "O(1)",
+              "timeDeduction": 0,
+              "spaceDeduction": 0,
+              "complexityAdjustedScore": 400,
+              "wrongSubmissions": 0,
+              "wrongPenalty": 0,
+              "reviewStatus": "AUTOMATED",
+              "reason": "Constant time O(1): no loops or recursive calls detected; direct calculation or lookup. | Auxiliary Space: Constant O(1) auxiliary space: only scalar variables and pointers allocated in memory.",
+              "finalProblemScore": 400
+            }
+          }
+        },
+        "BetaTeam": {
+          "score": 200,
+          "balance": 1000,
+          "solved": [
+            "E1"
+          ],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {
+            "E1": {
+              "status": "SOLVED",
+              "solvedBy": "BetaTeam-01",
+              "solvedByName": "Team Member",
+              "solvedAt": "2026-10-12T18:26:30.507Z",
+              "baseScore": 200,
+              "difficulty": "Easy",
+              "timeComplexity": "O(1)",
+              "spaceComplexity": "O(1)",
+              "timeDeduction": 0,
+              "spaceDeduction": 0,
+              "complexityAdjustedScore": 200,
+              "wrongSubmissions": 0,
+              "wrongPenalty": 0,
+              "reviewStatus": "AUTOMATED",
+              "reason": "Constant time O(1): no loops or recursive calls detected; direct calculation or lookup. | Auxiliary Space: Constant O(1) auxiliary space: only scalar variables and pointers allocated in memory.",
+              "finalProblemScore": 200
+            }
+          }
+        }
+      },
+      "transactions": [],
+      "unlockHistory": []
+    },
+    {
+      "id": "EVT-MV5L3EKA",
+      "name": "QUBIT Code Auctioneer",
+      "startedAt": "2026-10-12T18:27:04.188Z",
+      "endedAt": "2026-10-12T18:29:18.937Z",
+      "participatingTeams": [
+        "SYNORA"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "SYNORA",
+          "captainName": "Mohd Salman",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        }
+      ],
+      "teamSnapshots": {
+        "SYNORA": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        }
+      },
+      "transactions": [],
+      "unlockHistory": []
+    },
+    {
+      "id": "EVT-MV5LS432",
+      "name": "QUBIT Code Auctioneer #10",
+      "startedAt": "2026-10-12T18:27:04.188Z",
+      "endedAt": "2026-10-12T18:46:17.006Z",
+      "participatingTeams": [
+        "SYNORA",
+        "CyberKnights",
+        "AlphaTeam",
+        "BetaTeam"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "SYNORA",
+          "captainName": "Mohd Salman",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        },
+        {
+          "name": "CyberKnights",
+          "captainName": "Arjun Rao",
+          "size": 2,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 2
+        },
+        {
+          "name": "AlphaTeam",
+          "captainName": "Alpha Leader",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 3
+        },
+        {
+          "name": "BetaTeam",
+          "captainName": "Beta Leader",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 4
+        }
+      ],
+      "teamSnapshots": {
+        "SYNORA": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "CyberKnights": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "AlphaTeam": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "BetaTeam": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        }
+      },
+      "transactions": [],
+      "unlockHistory": []
+    },
+    {
+      "id": "EVT-MV5LS43B",
+      "name": "QUBIT Code Auctioneer #11",
+      "startedAt": "2026-10-12T18:46:17.015Z",
+      "endedAt": "2026-10-12T18:47:19.814Z",
+      "participatingTeams": [
+        "SYNORA",
+        "CyberKnights",
+        "AlphaTeam",
+        "BetaTeam"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "SYNORA",
+          "captainName": "Mohd Salman",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        },
+        {
+          "name": "CyberKnights",
+          "captainName": "Arjun Rao",
+          "size": 2,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 2
+        },
+        {
+          "name": "AlphaTeam",
+          "captainName": "Alpha Leader",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 3
+        },
+        {
+          "name": "BetaTeam",
+          "captainName": "Beta Leader",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 4
+        }
+      ],
+      "teamSnapshots": {
+        "SYNORA": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "CyberKnights": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "AlphaTeam": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "BetaTeam": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        }
+      },
+      "transactions": [],
+      "unlockHistory": []
+    },
+    {
+      "id": "EVT-MV5LTGKQ",
+      "name": "QUBIT Code Auctioneer #12",
+      "startedAt": "2026-10-12T18:47:19.850Z",
+      "endedAt": "2026-10-12T18:47:19.905Z",
+      "participatingTeams": [
+        "TestTeam_mv5ltgjx"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "TestTeam_mv5ltgjx",
+          "captainName": "Alice Leader",
+          "size": 2,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 960,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        }
+      ],
+      "teamSnapshots": {
+        "TestTeam_mv5ltgjx": {
+          "score": 0,
+          "balance": 960,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        }
+      },
+      "transactions": [
+        {
+          "id": "TXN-HINT-1791830839879-4PVW",
+          "teamId": "TestTeam_mv5ltgjx",
+          "teamName": "TestTeam_mv5ltgjx",
+          "type": "HINT_PASS",
+          "cardType": "HINT_PASS",
+          "cost": 40,
+          "price": 40,
+          "problemId": null,
+          "purchasedBy": "TestTeam_mv5ltgjx-01",
+          "purchasedByName": "Team Member",
+          "remainingBalance": 960,
+          "timestamp": 1791830839879,
+          "isoTime": "2026-10-12T18:47:19.879Z"
+        }
+      ],
+      "unlockHistory": []
+    },
+    {
+      "id": "EVT-MV5LZOQJ",
+      "name": "QUBIT Code Auctioneer",
+      "startedAt": "2026-10-12T18:52:10.363Z",
+      "endedAt": "2026-10-12T18:52:13.761Z",
+      "participatingTeams": [
+        "SYNORA",
+        "CyberKnights",
+        "AlphaTeam",
+        "BetaTeam"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "SYNORA",
+          "captainName": "Mohd Salman",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        },
+        {
+          "name": "CyberKnights",
+          "captainName": "Arjun Rao",
+          "size": 2,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 2
+        },
+        {
+          "name": "AlphaTeam",
+          "captainName": "Alpha Leader",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 3
+        },
+        {
+          "name": "BetaTeam",
+          "captainName": "Beta Leader",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 4
+        }
+      ],
+      "teamSnapshots": {
+        "SYNORA": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "CyberKnights": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "AlphaTeam": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "BetaTeam": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        }
+      },
+      "transactions": [],
+      "unlockHistory": []
+    },
+    {
+      "id": "EVT-MV5LZUSZ",
+      "name": "QUBIT Code Auctioneer",
+      "startedAt": "2026-10-12T18:52:18.227Z",
+      "endedAt": "2026-10-12T18:52:23.026Z",
+      "participatingTeams": [
+        "SYNORA",
+        "CyberKnights",
+        "AlphaTeam",
+        "BetaTeam"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "SYNORA",
+          "captainName": "Mohd Salman",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        },
+        {
+          "name": "CyberKnights",
+          "captainName": "Arjun Rao",
+          "size": 2,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 2
+        },
+        {
+          "name": "AlphaTeam",
+          "captainName": "Alpha Leader",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 3
+        },
+        {
+          "name": "BetaTeam",
+          "captainName": "Beta Leader",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 4
+        }
+      ],
+      "teamSnapshots": {
+        "SYNORA": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "CyberKnights": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "AlphaTeam": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "BetaTeam": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        }
+      },
+      "transactions": [],
+      "unlockHistory": []
+    },
+    {
+      "id": "EVT-MV5M0NOC",
+      "name": "QUBIT Code Auctioneer",
+      "startedAt": "2026-10-12T18:52:55.644Z",
+      "endedAt": "2026-10-12T18:53:02.943Z",
+      "participatingTeams": [
+        "SYNORA",
+        "CyberKnights",
+        "AlphaTeam",
+        "BetaTeam"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "SYNORA",
+          "captainName": "Mohd Salman",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        },
+        {
+          "name": "CyberKnights",
+          "captainName": "Arjun Rao",
+          "size": 2,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 2
+        },
+        {
+          "name": "AlphaTeam",
+          "captainName": "Alpha Leader",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 3
+        },
+        {
+          "name": "BetaTeam",
+          "captainName": "Beta Leader",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 4
+        }
+      ],
+      "teamSnapshots": {
+        "SYNORA": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "CyberKnights": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "AlphaTeam": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "BetaTeam": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        }
+      },
+      "transactions": [],
+      "unlockHistory": []
+    },
+    {
+      "id": "EVT-MV5M3U3U",
+      "name": "QUBIT Code Auctioneer",
+      "startedAt": "2026-10-12T18:55:23.946Z",
+      "endedAt": "2026-10-12T18:55:29.212Z",
+      "participatingTeams": [
+        "SYNORA",
+        "CyberKnights",
+        "AlphaTeam",
+        "BetaTeam"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "SYNORA",
+          "captainName": "Mohd Salman",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        },
+        {
+          "name": "CyberKnights",
+          "captainName": "Arjun Rao",
+          "size": 2,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 2
+        },
+        {
+          "name": "AlphaTeam",
+          "captainName": "Alpha Leader",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 3
+        },
+        {
+          "name": "BetaTeam",
+          "captainName": "Beta Leader",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 4
+        }
+      ],
+      "teamSnapshots": {
+        "SYNORA": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "CyberKnights": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "AlphaTeam": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "BetaTeam": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        }
+      },
+      "transactions": [],
+      "unlockHistory": []
+    },
+    {
+      "id": "EVT-MV5ME5V4",
+      "name": "QUBIT Code Auctioneer #17",
+      "startedAt": "2026-10-12T19:03:25.744Z",
+      "endedAt": "2026-10-12T19:03:25.771Z",
+      "participatingTeams": [
+        "Team_mv5me5u5"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "Team_mv5me5u5",
+          "captainName": "Captain Marvel",
+          "size": 2,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 960,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        }
+      ],
+      "teamSnapshots": {
+        "Team_mv5me5u5": {
+          "score": 0,
+          "balance": 960,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        }
+      },
+      "transactions": [
+        {
+          "id": "TXN-HINT-1791831805770-D0GM",
+          "teamId": "Team_mv5me5u5",
+          "teamName": "Team_mv5me5u5",
+          "type": "HINT_PASS",
+          "cardType": "HINT_PASS",
+          "cost": 40,
+          "price": 40,
+          "problemId": null,
+          "purchasedBy": "Team_mv5me5u5-01",
+          "purchasedByName": "Team Member",
+          "remainingBalance": 960,
+          "timestamp": 1791831805770,
+          "isoTime": "2026-10-12T19:03:25.770Z"
+        }
+      ],
+      "unlockHistory": []
+    },
+    {
+      "id": "EVT-MV5ME5VY",
+      "name": "QUBIT Code Auctioneer #18",
+      "startedAt": "2026-10-12T19:03:25.774Z",
+      "endedAt": "2026-10-12T19:03:25.799Z",
+      "participatingTeams": [
+        "Team_mv5me5u5"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "Team_mv5me5u5",
+          "captainName": "Captain Marvel",
+          "size": 2,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        }
+      ],
+      "teamSnapshots": {
+        "Team_mv5me5u5": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        }
+      },
+      "transactions": [],
+      "unlockHistory": []
+    },
+    {
+      "id": "EVT-MV5MOEYG",
+      "name": "QUBIT Code Auctioneer",
+      "startedAt": "2026-10-12T19:11:24.088Z",
+      "endedAt": "2026-10-12T19:11:29.003Z",
+      "participatingTeams": [
+        "SYNORA",
+        "CyberKnights",
+        "AlphaTeam",
+        "BetaTeam"
+      ],
+      "finalLeaderboard": [
+        {
+          "name": "SYNORA",
+          "captainName": "Mohd Salman",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 1
+        },
+        {
+          "name": "CyberKnights",
+          "captainName": "Arjun Rao",
+          "size": 2,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 2
+        },
+        {
+          "name": "AlphaTeam",
+          "captainName": "Alpha Leader",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 3
+        },
+        {
+          "name": "BetaTeam",
+          "captainName": "Beta Leader",
+          "size": 1,
+          "score": 0,
+          "solvedCount": 0,
+          "solved": [],
+          "balance": 1000,
+          "wrongAttempts": 0,
+          "hintsUsed": 0,
+          "sabotagesCount": 0,
+          "violationsCount": 0,
+          "rank": 4
+        }
+      ],
+      "teamSnapshots": {
+        "SYNORA": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "CyberKnights": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "AlphaTeam": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        },
+        "BetaTeam": {
+          "score": 0,
+          "balance": 1000,
+          "solved": [],
+          "unlocked": [],
+          "wrong": 0,
+          "problemStatuses": {}
+        }
+      },
+      "transactions": [],
+      "unlockHistory": []
+    }
+  ],
+  "currentEvent": {
+    "id": "EVT-MV6D5CUK",
+    "name": "QUBIT Code Auctioneer",
+    "status": "EVENT_LIVE",
+    "startedAt": "2026-10-13T07:32:24.525Z",
+    "endedAt": null,
+    "participatingTeams": [],
+    "teamParticipationRecords": {},
+    "auctionEnded": false,
+    "auctionStatus": "AUCTION_ACTIVE",
+    "auctionEndedAt": null,
+    "isBiddingActive": true
+  },
+  "transactions": [
+    {
+      "id": "TXN-AUC-BONUS-1791891625516-CW6P",
+      "type": "AUCTION_BONUS",
+      "teamName": "OmegaTesters",
+      "problemId": "AUCTION_FINALIZE",
+      "problemTitle": "Auction ByteCoin Conversion Bonus",
+      "cardType": "BONUS",
+      "bidPrice": 0,
+      "bidAmount": 0,
+      "price": 0,
+      "previousBalance": 400,
+      "remainingBalance": 400,
+      "bonusPoints": 40,
+      "previousScore": 370,
+      "newScore": 410,
+      "status": "AWARDED",
+      "timestamp": "2026-10-13T11:40:25.516Z",
+      "displayTime": "05:10 PM"
+    }
+  ],
+  "unlockHistory": [],
+  "submissions": [],
+  "telemetry": [
+    {
+      "id": "1791821144999-2bvdz4",
+      "teamName": "SYNORA",
+      "memberId": "SYNORA-001-M01",
+      "event": "TAB_SWITCH",
+      "details": "Switched away from browser tab or minimized window.",
+      "timestamp": 1791821144999,
+      "isoTime": "2026-10-12T16:05:44.999Z"
+    },
+    {
+      "id": "1791821143679-5a5t3c",
+      "teamName": "SYNORA",
+      "memberId": "SYNORA-001-M01",
+      "event": "FULLSCREEN_EXIT",
+      "details": "Exited fullscreen examination mode.",
+      "timestamp": 1791821143679,
+      "isoTime": "2026-10-12T16:05:43.679Z"
+    },
+    {
+      "id": "1791821142690-u62n5z",
+      "teamName": "SYNORA",
+      "memberId": "SYNORA-001-M01",
+      "event": "FOCUS_LOST",
+      "details": "Window lost focus (switched to external application).",
+      "timestamp": 1791821142690,
+      "isoTime": "2026-10-12T16:05:42.690Z"
+    }
+  ],
+  "config": {
+    "adminPin": "qubit",
+    "maxFlags": 3,
+    "executionTimeoutMs": 3000,
+    "initialTeamBalance": 1000
+  },
+  "scoringConfig": {
+    "baseScores": {
+      "Easy": 400,
+      "Medium": 650,
+      "Hard": 800
+    },
+    "problemBaseScores": {
+      "P1": 200
+    },
+    "problemDifficulties": {},
+    "timeComplexityDeductions": {
+      "O(1)": 0,
+      "O(log n)": 5,
+      "O(n)": 10,
+      "O(n log n)": 15,
+      "O(n^2)": 25,
+      "O(n²)": 25,
+      "O(n^3)": 40,
+      "O(n³)": 40,
+      "O(2^n)": 60,
+      "O(2ⁿ)": 60,
+      "O(n!)": 80
+    },
+    "spaceComplexityDeductions": {
+      "O(1)": 0,
+      "O(log n)": 5,
+      "O(n)": 10,
+      "O(n^2)": 20,
+      "O(n²)": 20,
+      "O(n^3+)": 30,
+      "O(n³+)": 30
+    },
+    "wrongSubmissionPenalty": 5
+  },
+  "purchasedProblems": {},
+  "purchasedCards": {}
+}

@@ -1,0 +1,690 @@
+import React, { useState } from 'react';
+import { Lightbulb, Zap, Coins, Check, X, ShieldAlert, Lock, Unlock } from 'lucide-react';
+import { purchaseHintPass, purchaseSabotageCard, useHintPass } from '../services/api';
+import { SabotageTargetModal } from './SabotageTargetModal';
+
+export function PowerCardsSection({
+  team,
+  currentMember,
+  unlockedProblems = [],
+  purchasedCards = {},
+  eventState = null,
+  onTeamUpdated,
+  onOpenProblem
+}) {
+  const [loadingHint, setLoadingHint] = useState(false);
+  const [loadingSabotage, setLoadingSabotage] = useState(false);
+  const [showSabotageModal, setShowSabotageModal] = useState(false);
+  const [showHintModal, setShowHintModal] = useState(false);
+  const [selectedHintProblemId, setSelectedHintProblemId] = useState('');
+  const [notification, setNotification] = useState(null);
+  const [recentUnlockedCard, setRecentUnlockedCard] = useState(null);
+
+  const teamBalance = team?.balance ?? 1000;
+  const hintPassesCount = team?.hintPassesCount || 0;
+  const sabotageCardsCount = team?.sabotageCardsCount || 0;
+  const canAfford = teamBalance >= 40;
+
+  const isAuctionEnded = Boolean(
+    eventState?.auctionStatus === 'ENDED' ||
+    (eventState && eventState.isAuctionActive === false)
+  );
+
+  const hintPurchase = purchasedCards?.HINT;
+  const sabotagePurchase = purchasedCards?.SABOTAGE;
+
+  const isHintSoldToOther = Boolean(
+    hintPurchase && hintPurchase.teamName && hintPurchase.teamName !== team?.name
+  );
+  const isSabotageSoldToOther = Boolean(
+    sabotagePurchase && sabotagePurchase.teamName && sabotagePurchase.teamName !== team?.name
+  );
+
+  const isHintUnlocked = Boolean(
+    team?.unlockedCards?.includes('HINT') ||
+    team?.hintUnlocked ||
+    (hintPurchase && hintPurchase.teamName === team?.name)
+  );
+  const isSabotageUnlocked = Boolean(
+    team?.unlockedCards?.includes('SABOTAGE') ||
+    team?.sabotageUnlocked ||
+    (sabotagePurchase && sabotagePurchase.teamName === team?.name)
+  );
+
+  const unlockedWithoutHints = unlockedProblems.filter(
+    (p) => !team?.revealedHints || !team.revealedHints[p.id]
+  );
+
+  const handlePurchaseHintPass = async () => {
+    if (isAuctionEnded) {
+      setNotification({
+        type: 'error',
+        message: 'Auction has ended! Purchases are no longer allowed.'
+      });
+      return;
+    }
+    if (isHintSoldToOther) {
+      setNotification({
+        type: 'error',
+        message: 'Cannot buy this card! It has already been purchased by another team.'
+      });
+      return;
+    }
+    if (!canAfford) {
+      setNotification({
+        type: 'error',
+        message: 'Insufficient balance to purchase Hint Pass.'
+      });
+      return;
+    }
+
+    setLoadingHint(true);
+    setNotification(null);
+    try {
+      const res = await purchaseHintPass({
+        teamName: team.name,
+        memberId: currentMember?.memberId
+      });
+      setNotification({
+        type: 'success',
+        message: '💡 Hint Pass purchased! Added to inventory.'
+      });
+      if (onTeamUpdated) onTeamUpdated(res.team);
+    } catch (err) {
+      setNotification({ type: 'error', message: err.message || 'Failed to purchase Hint Pass.' });
+    } finally {
+      setLoadingHint(false);
+    }
+  };
+
+  const handleUseHintPassOnProblem = async (problemId) => {
+    if (!problemId) return;
+    setLoadingHint(true);
+    setNotification(null);
+    try {
+      const res = await useHintPass({
+        teamName: team.name,
+        memberId: currentMember?.memberId,
+        problemId
+      });
+      setNotification({
+        type: 'success',
+        message: `💡 Algorithmic Hint unlocked for "${problemId}"! Visible to all team members.`
+      });
+      setShowHintModal(false);
+      setSelectedHintProblemId('');
+      if (onTeamUpdated) onTeamUpdated(res.team);
+      if (onOpenProblem) onOpenProblem(problemId);
+    } catch (err) {
+      setNotification({ type: 'error', message: err.message || 'Failed to reveal hint.' });
+    } finally {
+      setLoadingHint(false);
+    }
+  };
+
+  const handlePurchaseSabotage = async () => {
+    if (isAuctionEnded) {
+      setNotification({
+        type: 'error',
+        message: 'Auction has ended! Purchases are no longer allowed.'
+      });
+      return;
+    }
+    if (isSabotageSoldToOther) {
+      setNotification({
+        type: 'error',
+        message: 'Cannot buy this card! It has already been purchased by another team.'
+      });
+      return;
+    }
+    if (!canAfford) {
+      setNotification({
+        type: 'error',
+        message: 'Insufficient balance to purchase Sabotage Card.'
+      });
+      return;
+    }
+
+    setLoadingSabotage(true);
+    setNotification(null);
+    try {
+      const res = await purchaseSabotageCard({
+        teamName: team.name,
+        memberId: currentMember?.memberId
+      });
+      setNotification({
+        type: 'success',
+        message: '⚡ Sabotage Card purchased! Added to inventory.'
+      });
+      if (onTeamUpdated) onTeamUpdated(res.team);
+    } catch (err) {
+      setNotification({ type: 'error', message: err.message || 'Failed to purchase Sabotage Card.' });
+    } finally {
+      setLoadingSabotage(false);
+    }
+  };
+
+  return (
+    <section style={{ marginBottom: '32px' }}>
+      {/* Section Subheader */}
+      <div style={{
+        display: 'flex',
+        alignItems: 'baseline',
+        justifyContent: 'space-between',
+        marginBottom: '16px'
+      }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+          <h2 style={{
+            margin: 0,
+            fontSize: '18px',
+            fontWeight: 700,
+            color: '#ffffff',
+            letterSpacing: '0.2px'
+          }}>
+            Power Cards
+          </h2>
+          <span style={{
+            fontSize: '11px',
+            color: 'var(--txt-dim)',
+            background: 'rgba(255, 255, 255, 0.05)',
+            border: '1px solid rgba(255, 255, 255, 0.08)',
+            padding: '1px 8px',
+            borderRadius: '12px'
+          }}>
+            Shared Inventory
+          </span>
+        </div>
+
+        <div style={{ fontSize: '13px', color: 'var(--txt-muted)' }}>
+          Shared Balance: <b style={{ color: '#ffffff', fontFamily: 'var(--font-mono)' }}>{teamBalance} ByteCoins</b>
+        </div>
+      </div>
+
+      {/* Global Card Notification */}
+      {notification && (
+        <div style={{
+          padding: '10px 14px',
+          borderRadius: '8px',
+          background: notification.type === 'success' ? 'rgba(63, 185, 80, 0.1)' : 'rgba(248, 81, 73, 0.1)',
+          border: `1px solid ${notification.type === 'success' ? 'rgba(63, 185, 80, 0.3)' : 'rgba(248, 81, 73, 0.3)'}`,
+          color: notification.type === 'success' ? '#3fb950' : '#f85149',
+          fontSize: '13px',
+          fontWeight: 500,
+          marginBottom: '16px',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between'
+        }}>
+          <span>{notification.message}</span>
+          <button
+            onClick={() => setNotification(null)}
+            style={{ background: 'transparent', border: 'none', color: 'inherit', cursor: 'pointer', padding: 0 }}
+          >
+            <X size={15} />
+          </button>
+        </div>
+      )}
+
+      {/* Grid: 2 Distinct Hero Power Cards */}
+      <div style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
+        gap: '20px'
+      }}>
+        {/* ============================================================ */}
+        {/* 1. BLUE — HINT PASS                                          */}
+        {/* ============================================================ */}
+        <div
+          className={recentUnlockedCard === 'HINT' ? 'card-unlocked-reveal' : ''}
+          style={{
+            background: 'linear-gradient(180deg, rgba(30, 80, 180, 0.12) 0%, rgba(13, 17, 28, 0.85) 100%)',
+            border: `1px solid ${isHintUnlocked ? 'rgba(56, 139, 253, 0.3)' : 'rgba(56, 139, 253, 0.2)'}`,
+            borderRadius: '14px',
+            padding: '24px 22px',
+            position: 'relative',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: isHintUnlocked ? 'space-between' : 'center',
+            minHeight: '210px',
+            boxShadow: isHintUnlocked ? '0 8px 32px rgba(0, 0, 0, 0.35)' : '0 8px 24px rgba(0, 0, 0, 0.4)',
+            transition: 'border-color 0.2s ease, transform 0.2s ease'
+          }}
+          onMouseEnter={(e) => {
+            e.currentTarget.style.borderColor = 'rgba(56, 139, 253, 0.5)';
+            e.currentTarget.style.transform = 'translateY(-2px)';
+          }}
+          onMouseLeave={(e) => {
+            e.currentTarget.style.borderColor = isHintUnlocked ? 'rgba(56, 139, 253, 0.3)' : 'rgba(56, 139, 253, 0.2)';
+            e.currentTarget.style.transform = 'translateY(0)';
+          }}
+        >
+          {!isHintUnlocked ? (
+            <div style={{
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center',
+              textAlign: 'center',
+              padding: '30px 16px',
+              gap: '14px'
+            }}>
+              <div style={{
+                width: '50px',
+                height: '50px',
+                borderRadius: '12px',
+                background: 'rgba(56, 139, 253, 0.12)',
+                border: '1px solid rgba(56, 139, 253, 0.3)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                color: '#58a6ff',
+                boxShadow: '0 4px 18px rgba(56, 139, 253, 0.15)'
+              }}>
+                <Lock size={24} />
+              </div>
+
+              <h3 style={{
+                margin: 0,
+                fontSize: '18px',
+                fontWeight: 700,
+                color: '#ffffff',
+                letterSpacing: '0.2px'
+              }}>
+                Hint Pass
+              </h3>
+
+              <div style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '6px',
+                fontSize: '13px',
+                fontWeight: 600,
+                color: isHintSoldToOther ? '#d29922' : isAuctionEnded ? 'var(--txt-dim)' : '#58a6ff',
+                background: isHintSoldToOther ? 'rgba(210, 153, 34, 0.12)' : isAuctionEnded ? 'rgba(255, 255, 255, 0.04)' : 'rgba(56, 139, 253, 0.1)',
+                border: `1px solid ${isHintSoldToOther ? 'rgba(210, 153, 34, 0.3)' : isAuctionEnded ? 'rgba(255, 255, 255, 0.1)' : 'rgba(56, 139, 253, 0.25)'}`,
+                padding: '5px 14px',
+                borderRadius: '20px'
+              }}>
+                <Lock size={12} />
+                <span>{isHintSoldToOther ? `SOLD to ${hintPurchase.teamName}` : isAuctionEnded ? 'Auction Ended' : 'Locked'}</span>
+              </div>
+            </div>
+          ) : (
+            <>
+              <div>
+                {/* Top Row: Icon + Inventory Tag */}
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '18px' }}>
+                  <div style={{
+                    width: '42px',
+                    height: '42px',
+                    borderRadius: '10px',
+                    background: 'rgba(56, 139, 253, 0.15)',
+                    border: '1px solid rgba(56, 139, 253, 0.35)',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    color: '#58a6ff'
+                  }}>
+                    <Lightbulb size={22} />
+                  </div>
+
+                  <span style={{
+                    fontSize: '11px',
+                    fontWeight: 600,
+                    color: hintPassesCount > 0 ? '#58a6ff' : 'var(--txt-dim)',
+                    background: hintPassesCount > 0 ? 'rgba(56, 139, 253, 0.12)' : 'rgba(255, 255, 255, 0.04)',
+                    border: `1px solid ${hintPassesCount > 0 ? 'rgba(56, 139, 253, 0.3)' : 'rgba(255, 255, 255, 0.08)'}`,
+                    padding: '3px 10px',
+                    borderRadius: '12px'
+                  }}>
+                    {hintPassesCount} Available
+                  </span>
+                </div>
+
+                {/* Title & Subtitle */}
+                <h3 style={{
+                  margin: '0 0 4px',
+                  fontSize: '18px',
+                  fontWeight: 700,
+                  color: '#ffffff',
+                  letterSpacing: '0.2px'
+                }}>
+                  Hint Pass
+                </h3>
+                <div style={{
+                  fontSize: '13px',
+                  color: 'var(--txt-muted)',
+                  marginBottom: '16px'
+                }}>
+                  Strategic assistance
+                </div>
+              </div>
+
+              {/* Action Row */}
+              <div style={{ display: 'flex', gap: '8px', marginTop: '12px' }}>
+                {hintPassesCount > 0 ? (
+                  <>
+                    <button
+                      type="button"
+                      className="btn-blue"
+                      onClick={() => setShowHintModal(true)}
+                      style={{
+                        flex: 1,
+                        padding: '9px 14px',
+                        fontSize: '13px',
+                        borderRadius: '8px'
+                      }}
+                    >
+                      <Check size={14} /> Use Hint
+                    </button>
+                    <button
+                      type="button"
+                      className="btn-ghost"
+                      onClick={handlePurchaseHintPass}
+                      disabled={loadingHint || !canAfford || isAuctionEnded || isHintSoldToOther}
+                      style={{
+                        padding: '9px 14px',
+                        fontSize: '13px',
+                        borderRadius: '8px'
+                      }}
+                      title="Purchase additional Hint Pass"
+                    >
+                      {isAuctionEnded ? 'Ended' : isHintSoldToOther ? 'Sold' : '+ Buy'}
+                    </button>
+                  </>
+                ) : (
+                  <button
+                    type="button"
+                    className="btn-blue"
+                    onClick={handlePurchaseHintPass}
+                    disabled={loadingHint || !canAfford || isAuctionEnded || isHintSoldToOther}
+                    style={{
+                      width: '100%',
+                      padding: '10px 14px',
+                      fontSize: '13px',
+                      borderRadius: '8px'
+                    }}
+                  >
+                    {loadingHint ? 'Purchasing...' : isAuctionEnded ? 'Auction Ended' : isHintSoldToOther ? 'Sold' : canAfford ? 'Purchase' : 'Unavailable'}
+                  </button>
+                )}
+              </div>
+            </>
+          )}
+        </div>
+
+        {/* ============================================================ */}
+        {/* 2. RED — SABOTAGE CARD                                       */}
+        {/* ============================================================ */}
+        <div
+          className={recentUnlockedCard === 'SABOTAGE' ? 'card-unlocked-reveal' : ''}
+          style={{
+            background: 'linear-gradient(180deg, rgba(180, 25, 60, 0.12) 0%, rgba(20, 10, 16, 0.85) 100%)',
+            border: `1px solid ${isSabotageUnlocked ? 'rgba(248, 81, 73, 0.3)' : 'rgba(248, 81, 73, 0.2)'}`,
+            borderRadius: '14px',
+            padding: '24px 22px',
+            position: 'relative',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: isSabotageUnlocked ? 'space-between' : 'center',
+            minHeight: '210px',
+            boxShadow: isSabotageUnlocked ? '0 8px 32px rgba(0, 0, 0, 0.35)' : '0 8px 24px rgba(0, 0, 0, 0.4)',
+            transition: 'border-color 0.2s ease, transform 0.2s ease'
+          }}
+          onMouseEnter={(e) => {
+            e.currentTarget.style.borderColor = 'rgba(248, 81, 73, 0.5)';
+            e.currentTarget.style.transform = 'translateY(-2px)';
+          }}
+          onMouseLeave={(e) => {
+            e.currentTarget.style.borderColor = isSabotageUnlocked ? 'rgba(248, 81, 73, 0.3)' : 'rgba(248, 81, 73, 0.2)';
+            e.currentTarget.style.transform = 'translateY(0)';
+          }}
+        >
+          {!isSabotageUnlocked ? (
+            <div style={{
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center',
+              textAlign: 'center',
+              padding: '30px 16px',
+              gap: '14px'
+            }}>
+              <div style={{
+                width: '50px',
+                height: '50px',
+                borderRadius: '12px',
+                background: 'rgba(248, 81, 73, 0.12)',
+                border: '1px solid rgba(248, 81, 73, 0.3)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                color: '#ff7b72',
+                boxShadow: '0 4px 18px rgba(248, 81, 73, 0.15)'
+              }}>
+                <Lock size={24} />
+              </div>
+
+              <h3 style={{
+                margin: 0,
+                fontSize: '18px',
+                fontWeight: 700,
+                color: '#ffffff',
+                letterSpacing: '0.2px'
+              }}>
+                Sabotage Card
+              </h3>
+
+              <div style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '6px',
+                fontSize: '13px',
+                fontWeight: 600,
+                color: isSabotageSoldToOther ? '#d29922' : isAuctionEnded ? 'var(--txt-dim)' : '#ff7b72',
+                background: isSabotageSoldToOther ? 'rgba(210, 153, 34, 0.12)' : isAuctionEnded ? 'rgba(255, 255, 255, 0.04)' : 'rgba(248, 81, 73, 0.1)',
+                border: `1px solid ${isSabotageSoldToOther ? 'rgba(210, 153, 34, 0.3)' : isAuctionEnded ? 'rgba(255, 255, 255, 0.1)' : 'rgba(248, 81, 73, 0.25)'}`,
+                padding: '5px 14px',
+                borderRadius: '20px'
+              }}>
+                <Lock size={12} />
+                <span>{isSabotageSoldToOther ? `SOLD to ${sabotagePurchase.teamName}` : isAuctionEnded ? 'Auction Ended' : 'Locked'}</span>
+              </div>
+            </div>
+          ) : (
+            <>
+              <div>
+                {/* Top Row: Icon + Inventory Tag */}
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '18px' }}>
+                  <div style={{
+                    width: '42px',
+                    height: '42px',
+                    borderRadius: '10px',
+                    background: 'rgba(248, 81, 73, 0.15)',
+                    border: '1px solid rgba(248, 81, 73, 0.35)',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    color: '#ff7b72'
+                  }}>
+                    <Zap size={22} />
+                  </div>
+
+                  <span style={{
+                    fontSize: '11px',
+                    fontWeight: 600,
+                    color: sabotageCardsCount > 0 ? '#ff7b72' : 'var(--txt-dim)',
+                    background: sabotageCardsCount > 0 ? 'rgba(248, 81, 73, 0.12)' : 'rgba(255, 255, 255, 0.04)',
+                    border: `1px solid ${sabotageCardsCount > 0 ? 'rgba(248, 81, 73, 0.3)' : 'rgba(255, 255, 255, 0.08)'}`,
+                    padding: '3px 10px',
+                    borderRadius: '12px'
+                  }}>
+                    {sabotageCardsCount} Available
+                  </span>
+                </div>
+
+                {/* Title & Subtitle */}
+                <h3 style={{
+                  margin: '0 0 4px',
+                  fontSize: '18px',
+                  fontWeight: 700,
+                  color: '#ffffff',
+                  letterSpacing: '0.2px'
+                }}>
+                  Sabotage Card
+                </h3>
+                <div style={{
+                  fontSize: '13px',
+                  color: 'var(--txt-muted)',
+                  marginBottom: '16px'
+                }}>
+                  Freeze rival workspace
+                </div>
+              </div>
+
+              {/* Action Row */}
+              <div style={{ display: 'flex', gap: '8px', marginTop: '12px' }}>
+                {sabotageCardsCount > 0 ? (
+                  <>
+                    <button
+                      type="button"
+                      className="btn-danger"
+                      onClick={() => setShowSabotageModal(true)}
+                      style={{
+                        flex: 1,
+                        padding: '9px 14px',
+                        fontSize: '13px',
+                        borderRadius: '8px'
+                      }}
+                    >
+                      <Zap size={14} /> Use Sabotage
+                    </button>
+                    <button
+                      type="button"
+                      className="btn-ghost"
+                      onClick={handlePurchaseSabotage}
+                      disabled={loadingSabotage || !canAfford || isAuctionEnded || isSabotageSoldToOther}
+                      style={{
+                        padding: '9px 14px',
+                        fontSize: '13px',
+                        borderRadius: '8px'
+                      }}
+                      title="Purchase additional Sabotage Card"
+                    >
+                      {isAuctionEnded ? 'Ended' : isSabotageSoldToOther ? 'Sold' : '+ Buy'}
+                    </button>
+                  </>
+                ) : (
+                  <button
+                    type="button"
+                    className="btn-danger"
+                    onClick={handlePurchaseSabotage}
+                    disabled={loadingSabotage || !canAfford || isAuctionEnded || isSabotageSoldToOther}
+                    style={{
+                      width: '100%',
+                      padding: '10px 14px',
+                      fontSize: '13px',
+                      borderRadius: '8px',
+                      background: canAfford && !isAuctionEnded && !isSabotageSoldToOther ? 'rgba(248, 81, 73, 0.18)' : 'rgba(255, 255, 255, 0.04)',
+                      color: canAfford && !isAuctionEnded && !isSabotageSoldToOther ? '#ff7b72' : 'var(--txt-dim)',
+                      border: `1px solid ${canAfford && !isAuctionEnded && !isSabotageSoldToOther ? 'rgba(248, 81, 73, 0.4)' : 'rgba(255, 255, 255, 0.08)'}`
+                    }}
+                  >
+                    {loadingSabotage ? 'Purchasing...' : isAuctionEnded ? 'Auction Ended' : isSabotageSoldToOther ? 'Sold' : canAfford ? 'Purchase' : 'Unavailable'}
+                  </button>
+                )}
+              </div>
+            </>
+          )}
+        </div>
+      </div>
+
+      {/* Sabotage Target Modal */}
+      {showSabotageModal && (
+        <SabotageTargetModal
+          team={team}
+          currentMember={currentMember}
+          onClose={() => setShowSabotageModal(false)}
+          onSabotageSuccess={(res) => {
+            if (onTeamUpdated && res.attackingTeam) {
+              onTeamUpdated(res.attackingTeam);
+            }
+          }}
+        />
+      )}
+
+      {/* Pick Problem for Hint Modal */}
+      {showHintModal && (
+        <div className="ov" style={{ zIndex: 1000 }}>
+          <div className="box" style={{ maxWidth: '480px', width: '92%' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '16px' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <Lightbulb size={20} color="#58a6ff" />
+                <h3 style={{ margin: 0, color: '#ffffff', fontSize: '17px', fontWeight: 700 }}>
+                  Select Problem for Hint
+                </h3>
+              </div>
+              <button className="btn-ghost" onClick={() => setShowHintModal(false)} style={{ padding: '6px' }}>
+                <X size={16} />
+              </button>
+            </div>
+
+            <p style={{ fontSize: '13px', color: 'var(--txt-muted)', marginBottom: '16px', lineHeight: 1.5 }}>
+              Choose which unlocked problem to reveal the official algorithmic hint for. The hint is shared instantly with all team members.
+            </p>
+
+            {unlockedWithoutHints.length === 0 ? (
+              <div style={{
+                padding: '20px',
+                textAlign: 'center',
+                color: 'var(--txt-dim)',
+                background: 'rgba(255, 255, 255, 0.02)',
+                borderRadius: '8px',
+                border: '1px dashed rgba(255, 255, 255, 0.1)',
+                fontSize: '13px',
+                marginBottom: '16px'
+              }}>
+                {unlockedProblems.length === 0
+                  ? 'Your team has not unlocked any problems yet. Unlock a problem first before using a Hint Pass.'
+                  : 'All your currently unlocked problems already have their hints revealed!'}
+              </div>
+            ) : (
+              <div style={{ marginBottom: '20px' }}>
+                <label style={{ display: 'block', fontSize: '12px', color: 'var(--txt-muted)', fontWeight: 600, marginBottom: '6px' }}>
+                  Target Problem
+                </label>
+                <select
+                  value={selectedHintProblemId}
+                  onChange={(e) => setSelectedHintProblemId(e.target.value)}
+                  style={{ fontSize: '13px', padding: '10px 12px', width: '100%' }}
+                >
+                  <option value="">-- Choose an unlocked problem --</option>
+                  {unlockedWithoutHints.map((p) => (
+                    <option key={p.id} value={p.id}>
+                      {p.id} — {p.title} ({p.diff})
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
+
+            <div style={{ display: 'flex', gap: '10px', justifyContent: 'flex-end' }}>
+              <button type="button" className="btn-ghost" onClick={() => setShowHintModal(false)}>
+                Cancel
+              </button>
+              <button
+                type="button"
+                className="btn-blue"
+                onClick={() => handleUseHintPassOnProblem(selectedHintProblemId)}
+                disabled={loadingHint || !selectedHintProblemId}
+                style={{ padding: '8px 16px', borderRadius: '6px' }}
+              >
+                {loadingHint ? 'Revealing...' : 'Reveal Hint'}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+    </section>
+  );
+}
